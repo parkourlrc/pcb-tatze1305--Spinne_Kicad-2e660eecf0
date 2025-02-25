@@ -681,6 +681,30 @@
     [
       "63f5a8da-c9e8-4b26-9a17-2dbcdac59688",
       "Root"
+    ],
+    [
+      "a7ada917-8bb8-4ac2-bcd7-a57bcc611db9",
+      "usb_uart"
+    ],
+    [
+      "c5ee7fe1-eaa8-4f7f-ad12-ad7f6644cf41",
+      "USB-C"
+    ],
+    [
+      "9ea568c0-c905-4ceb-bb6c-d1afdbe07a3c",
+      "Power_Supply"
+    ],
+    [
+      "f8c52d35-9c91-4ece-a418-6be601f46123",
+      "Buttons"
+    ],
+    [
+      "dd117b6c-f700-4482-bafb-8749ed8805b3",
+      "ESP32"
+    ],
+    [
+      "b581cbc1-79d8-450b-8d05-e6f68d181d8f",
+      "Raspberry_Pi"
     ]
   ],
   "text_variables": {}

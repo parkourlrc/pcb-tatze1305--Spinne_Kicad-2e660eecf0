@@ -1,4 +1,4 @@
-24758288804193018
+24761769776316084
 Audio_Module
 Reverb_BTDR-1H
 Digital Reverberation Unit, http://www.belton.co.kr/inc/downfile.php?seq=17&file=pdf (footprint from http://www.uk-electronic.de/PDF/BTDR-1.pdf)
@@ -99519,6 +99519,13 @@ Switch
 2
 2
 bulme_footprints
+AZ1084CD50TRG1
+AZ1084CD-5.0TRG1-1
+Integrated Circuit
+0
+3
+3
+bulme_footprints
 DSBT2SDC24V
 DSBT2-S-DC24V-3
 Relay or Contactor
@@ -99574,6 +99581,13 @@ Diode
 0
 2
 2
+bulme_footprints
+SOP65P640X120-16N
+PW0016A
+Integrated Circuit
+0
+16
+16
 bulme_footprints
 SOP254P1016X460-8N
 LTV-826S
