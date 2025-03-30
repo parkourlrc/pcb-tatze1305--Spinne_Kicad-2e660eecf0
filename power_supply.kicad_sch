@@ -816,12 +816,6 @@
 		(color 0 0 0 0)
 		(uuid "60c6cd25-f0cd-4280-91b3-6e9a11a19e03")
 	)
-	(junction
-		(at 193.04 93.98)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6f07c5d2-2fe0-42c0-b18d-81d9f4f53c89")
-	)
 	(wire
 		(pts
 			(xy 147.32 102.87) (xy 147.32 106.68)
@@ -1044,7 +1038,7 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 93.98) (xy 193.04 97.79)
+			(xy 193.04 92.71) (xy 193.04 97.79)
 		)
 		(stroke
 			(width 0)
@@ -1061,26 +1055,6 @@
 			(type default)
 		)
 		(uuid "b5ba813b-4c29-40b7-be5c-6047a23d2200")
-	)
-	(wire
-		(pts
-			(xy 190.5 92.71) (xy 190.5 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b5d34044-ed12-4802-9c37-9a21364fe9b1")
-	)
-	(wire
-		(pts
-			(xy 193.04 92.71) (xy 193.04 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c9a1210f-eeb0-470c-b165-b2d78bf6bd87")
 	)
 	(wire
 		(pts
@@ -1101,16 +1075,6 @@
 			(type default)
 		)
 		(uuid "e0dc3d0d-55e8-48ff-9714-ea7cdd2460cd")
-	)
-	(wire
-		(pts
-			(xy 190.5 93.98) (xy 193.04 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e8ec923c-18fa-497c-9f0b-0b0fe4c92c10")
 	)
 	(wire
 		(pts
@@ -1191,16 +1155,6 @@
 			(justify left bottom)
 		)
 		(uuid "7d93c8b5-0eea-4495-808d-ff5268ae5751")
-	)
-	(label "vbus"
-		(at 190.5 92.71 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a8aaaa7d-1516-4de6-96fa-6583fa670f90")
 	)
 	(label "5V_RASPI"
 		(at 166.37 96.52 0)

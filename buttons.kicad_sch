@@ -581,131 +581,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "power:+5V"
-			(power)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "#PWR"
-				(at 0 -3.81 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Value" "+5V"
-				(at 0 3.556 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name \"+5V\""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "global power"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "+5V_0_1"
-				(polyline
-					(pts
-						(xy -0.762 1.27) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54) (xy 0.762 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "+5V_1_1"
-				(pin power_in line
-					(at 0 0 90)
-					(length 0)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "power:GND"
 			(power)
 			(pin_numbers
@@ -958,7 +833,7 @@
 	)
 	(wire
 		(pts
-			(xy 84.455 84.455) (xy 84.455 85.725)
+			(xy 84.455 83.82) (xy 84.455 85.725)
 		)
 		(stroke
 			(width 0)
@@ -1015,6 +890,17 @@
 			(type default)
 		)
 		(uuid "fc3934a4-fe20-4434-8bce-932b732e086f")
+	)
+	(hierarchical_label "EN_PU"
+		(shape input)
+		(at 84.455 83.82 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "35f57fc6-49b0-4bf7-8e38-101f4834ddf6")
 	)
 	(hierarchical_label "IO0"
 		(shape input)
@@ -1511,72 +1397,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5V")
-		(at 84.455 84.455 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "347f8c02-75b0-40e4-b74b-b57f4692c5a5")
-		(property "Reference" "#PWR036"
-			(at 84.455 88.265 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+5V"
-			(at 84.455 79.375 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 84.455 84.455 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 84.455 84.455 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 84.455 84.455 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "25c67917-ec4f-4cd7-a12d-d6e58e2bafc2")
-		)
-		(instances
-			(project "Spinne_Werkstatt"
-				(path "/63f5a8da-c9e8-4b26-9a17-2dbcdac59688/f8c52d35-9c91-4ece-a418-6be601f46123"
-					(reference "#PWR036")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 84.455 89.535 0)
 		(unit 1)
@@ -1586,8 +1406,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9daa416f-ca52-48af-a930-23f26db7ab77")
-		(property "Reference" "Status_RD1"
-			(at 86.995 88.2649 0)
+		(property "Reference" "EN_PU1"
+			(at 86.36 88.2649 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1596,7 +1416,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 86.995 90.8049 0)
+			(at 86.36 90.8049 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1604,7 +1424,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
 			(at 82.677 89.535 90)
 			(effects
 				(font
@@ -1640,7 +1460,7 @@
 		(instances
 			(project "Spinne_Werkstatt"
 				(path "/63f5a8da-c9e8-4b26-9a17-2dbcdac59688/f8c52d35-9c91-4ece-a418-6be601f46123"
-					(reference "Status_RD1")
+					(reference "EN_PU1")
 					(unit 1)
 				)
 			)
