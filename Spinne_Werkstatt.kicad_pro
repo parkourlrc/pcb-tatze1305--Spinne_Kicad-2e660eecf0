@@ -683,6 +683,14 @@
       "Root"
     ],
     [
+      "83c5a973-13ba-4318-b71a-cae1d9ce0ef2",
+      "LS_to_JST1"
+    ],
+    [
+      "d60388d8-8111-442f-8e3f-f620717e54a3",
+      "LS_to_JST2"
+    ],
+    [
       "a7ada917-8bb8-4ac2-bcd7-a57bcc611db9",
       "usb_uart"
     ],
@@ -705,6 +713,18 @@
     [
       "b581cbc1-79d8-450b-8d05-e6f68d181d8f",
       "Raspberry_Pi"
+    ],
+    [
+      "d40f195f-0071-476f-918f-764861c02098",
+      "servo"
+    ],
+    [
+      "6eb9ec0f-ffd5-43aa-9caa-ec49b59d11a7",
+      "LS_to_JST"
+    ],
+    [
+      "ac6ea8df-d6a1-4a13-b429-fead2a01d00c",
+      "LS_to_JST3"
     ]
   ],
   "text_variables": {}

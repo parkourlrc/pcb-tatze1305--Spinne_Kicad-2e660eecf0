@@ -1288,7 +1288,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "073947e6-849c-41c9-8a49-477d703982e7")
-		(property "Reference" "#PWR031"
+		(property "Reference" "#PWR034"
 			(at 241.3 113.03 0)
 			(effects
 				(font
@@ -1338,7 +1338,7 @@
 		(instances
 			(project "Spinne_Werkstatt"
 				(path "/63f5a8da-c9e8-4b26-9a17-2dbcdac59688/9ea568c0-c905-4ceb-bb6c-d1afdbe07a3c"
-					(reference "#PWR031")
+					(reference "#PWR034")
 					(unit 1)
 				)
 			)
@@ -1424,7 +1424,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "14ae7d96-41b0-4213-a611-8d4542a4c2b1")
-		(property "Reference" "#PWR026"
+		(property "Reference" "#PWR029"
 			(at 128.27 113.03 0)
 			(effects
 				(font
@@ -1474,7 +1474,7 @@
 		(instances
 			(project "Spinne_Werkstatt"
 				(path "/63f5a8da-c9e8-4b26-9a17-2dbcdac59688/9ea568c0-c905-4ceb-bb6c-d1afdbe07a3c"
-					(reference "#PWR026")
+					(reference "#PWR029")
 					(unit 1)
 				)
 			)
@@ -1506,7 +1506,7 @@
 				)
 			)
 		)
-		(property "Footprint" "bulme_footprints:SOT230P700X180-4N"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
 			(at 226.06 90.17 0)
 			(effects
 				(font
@@ -1577,7 +1577,7 @@
 				)
 			)
 		)
-		(property "Footprint" "AZ1084CD50TRG1"
+		(property "Footprint" "bulme_footprints:AZ1084CD50TRG1"
 			(at 90.17 191.44 0)
 			(effects
 				(font
@@ -1684,7 +1684,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "31c31eb1-9ec8-4b17-a0f0-8f7d789eaee0")
-		(property "Reference" "#PWR028"
+		(property "Reference" "#PWR031"
 			(at 162.56 113.03 0)
 			(effects
 				(font
@@ -1734,7 +1734,7 @@
 		(instances
 			(project "Spinne_Werkstatt"
 				(path "/63f5a8da-c9e8-4b26-9a17-2dbcdac59688/9ea568c0-c905-4ceb-bb6c-d1afdbe07a3c"
-					(reference "#PWR028")
+					(reference "#PWR031")
 					(unit 1)
 				)
 			)
@@ -1750,7 +1750,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "60004d78-37a6-4454-9b1e-0d4a1fde02be")
-		(property "Reference" "#PWR029"
+		(property "Reference" "#PWR032"
 			(at 209.55 113.03 0)
 			(effects
 				(font
@@ -1800,7 +1800,7 @@
 		(instances
 			(project "Spinne_Werkstatt"
 				(path "/63f5a8da-c9e8-4b26-9a17-2dbcdac59688/9ea568c0-c905-4ceb-bb6c-d1afdbe07a3c"
-					(reference "#PWR029")
+					(reference "#PWR032")
 					(unit 1)
 				)
 			)
@@ -1816,7 +1816,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6425c496-6a79-4ec0-9b1b-b451defa35cd")
-		(property "Reference" "#PWR030"
+		(property "Reference" "#PWR033"
 			(at 226.06 113.03 0)
 			(effects
 				(font
@@ -1866,7 +1866,7 @@
 		(instances
 			(project "Spinne_Werkstatt"
 				(path "/63f5a8da-c9e8-4b26-9a17-2dbcdac59688/9ea568c0-c905-4ceb-bb6c-d1afdbe07a3c"
-					(reference "#PWR030")
+					(reference "#PWR033")
 					(unit 1)
 				)
 			)
@@ -1882,7 +1882,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "72a4870d-83cb-48f9-8ad4-f874f58304ab")
-		(property "Reference" "#PWR024"
+		(property "Reference" "#PWR027"
 			(at 77.47 113.03 0)
 			(effects
 				(font
@@ -1932,7 +1932,7 @@
 		(instances
 			(project "Spinne_Werkstatt"
 				(path "/63f5a8da-c9e8-4b26-9a17-2dbcdac59688/9ea568c0-c905-4ceb-bb6c-d1afdbe07a3c"
-					(reference "#PWR024")
+					(reference "#PWR027")
 					(unit 1)
 				)
 			)
@@ -2385,7 +2385,7 @@
 				)
 			)
 		)
-		(property "Footprint" "AZ1084CD50TRG1"
+		(property "Footprint" "bulme_footprints:AZ1084CD50TRG1"
 			(at 160.02 191.44 0)
 			(effects
 				(font
@@ -2492,7 +2492,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c6df3a85-9e2f-428a-b486-4df6e6403805")
-		(property "Reference" "#PWR025"
+		(property "Reference" "#PWR028"
 			(at 92.71 113.03 0)
 			(effects
 				(font
@@ -2542,7 +2542,7 @@
 		(instances
 			(project "Spinne_Werkstatt"
 				(path "/63f5a8da-c9e8-4b26-9a17-2dbcdac59688/9ea568c0-c905-4ceb-bb6c-d1afdbe07a3c"
-					(reference "#PWR025")
+					(reference "#PWR028")
 					(unit 1)
 				)
 			)
@@ -2558,7 +2558,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e20670c0-79dc-477c-8829-9817f50187dd")
-		(property "Reference" "#PWR027"
+		(property "Reference" "#PWR030"
 			(at 147.32 113.03 0)
 			(effects
 				(font
@@ -2608,7 +2608,7 @@
 		(instances
 			(project "Spinne_Werkstatt"
 				(path "/63f5a8da-c9e8-4b26-9a17-2dbcdac59688/9ea568c0-c905-4ceb-bb6c-d1afdbe07a3c"
-					(reference "#PWR027")
+					(reference "#PWR030")
 					(unit 1)
 				)
 			)
@@ -2624,7 +2624,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "eff78820-fc80-4c20-bbc3-d85601b50715")
-		(property "Reference" "#PWR023"
+		(property "Reference" "#PWR026"
 			(at 58.42 113.03 0)
 			(effects
 				(font
@@ -2674,7 +2674,7 @@
 		(instances
 			(project "Spinne_Werkstatt"
 				(path "/63f5a8da-c9e8-4b26-9a17-2dbcdac59688/9ea568c0-c905-4ceb-bb6c-d1afdbe07a3c"
-					(reference "#PWR023")
+					(reference "#PWR026")
 					(unit 1)
 				)
 			)

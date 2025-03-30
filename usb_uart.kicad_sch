@@ -1029,6 +1029,16 @@
 	)
 	(wire
 		(pts
+			(xy 157.48 109.22) (xy 166.37 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5612d5f5-0fa9-4308-b521-8e4a9b34bacc")
+	)
+	(wire
+		(pts
 			(xy 146.05 86.36) (xy 151.13 86.36)
 		)
 		(stroke
@@ -1046,16 +1056,6 @@
 			(type default)
 		)
 		(uuid "5e4ae9b4-6e69-4efb-bc7c-d3ef58084790")
-	)
-	(wire
-		(pts
-			(xy 157.48 106.68) (xy 166.37 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "62a99c73-2bc0-4125-bfb7-34af14416ef7")
 	)
 	(wire
 		(pts
@@ -1129,16 +1129,6 @@
 	)
 	(wire
 		(pts
-			(xy 166.37 106.68) (xy 166.37 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9053244a-4ff4-4fef-8084-4623d93d2c91")
-	)
-	(wire
-		(pts
 			(xy 109.22 92.075) (xy 109.22 74.93)
 		)
 		(stroke
@@ -1159,7 +1149,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 105.41) (xy 157.48 106.68)
+			(xy 157.48 105.41) (xy 157.48 109.22)
 		)
 		(stroke
 			(width 0)
@@ -1365,7 +1355,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1eab8543-3b47-4048-9d59-1523509cf11e")
-		(property "Reference" "U3"
+		(property "Reference" "U1"
 			(at 138.0333 111.76 0)
 			(effects
 				(font
@@ -1462,7 +1452,7 @@
 		(instances
 			(project "Spinne_Werkstatt"
 				(path "/63f5a8da-c9e8-4b26-9a17-2dbcdac59688/a7ada917-8bb8-4ac2-bcd7-a57bcc611db9"
-					(reference "U3")
+					(reference "U1")
 					(unit 1)
 				)
 			)
@@ -1478,7 +1468,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "33bb3468-ab35-4d0f-957f-5e034a359435")
-		(property "Reference" "#PWR017"
+		(property "Reference" "#PWR020"
 			(at 109.22 123.825 0)
 			(effects
 				(font
@@ -1528,7 +1518,7 @@
 		(instances
 			(project "Spinne_Werkstatt"
 				(path "/63f5a8da-c9e8-4b26-9a17-2dbcdac59688/a7ada917-8bb8-4ac2-bcd7-a57bcc611db9"
-					(reference "#PWR017")
+					(reference "#PWR020")
 					(unit 1)
 				)
 			)
@@ -1544,7 +1534,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "706278bb-b2f6-4446-851a-e9708602dec5")
-		(property "Reference" "#PWR018"
+		(property "Reference" "#PWR021"
 			(at 135.89 123.825 0)
 			(effects
 				(font
@@ -1594,7 +1584,7 @@
 		(instances
 			(project ""
 				(path "/63f5a8da-c9e8-4b26-9a17-2dbcdac59688/a7ada917-8bb8-4ac2-bcd7-a57bcc611db9"
-					(reference "#PWR018")
+					(reference "#PWR021")
 					(unit 1)
 				)
 			)

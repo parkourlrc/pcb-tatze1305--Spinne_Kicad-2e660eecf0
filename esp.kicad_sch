@@ -2102,28 +2102,6 @@
 			)
 		)
 	)
-	(global_label "pin27"
-		(shape bidirectional)
-		(at 170.18 102.87 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "12bfc742-26a6-4bd3-b35a-ca8b762cc325")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 179.5983 102.87 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
 	(global_label "pin36"
 		(shape bidirectional)
 		(at 170.18 115.57 0)
@@ -2564,28 +2542,6 @@
 			)
 		)
 	)
-	(global_label "pin28"
-		(shape bidirectional)
-		(at 170.18 105.41 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "ac8b6e1f-4a42-4341-ba4b-effa1325697a")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 179.5983 105.41 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
 	(global_label "pin13"
 		(shape bidirectional)
 		(at 170.18 97.79 0)
@@ -2740,6 +2696,17 @@
 			)
 		)
 	)
+	(hierarchical_label "TX_2"
+		(shape input)
+		(at 170.18 105.41 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "07880232-300e-495f-bf75-685b7fc4b971")
+	)
 	(hierarchical_label "RX"
 		(shape input)
 		(at 170.18 85.09 0)
@@ -2784,6 +2751,17 @@
 			(justify right)
 		)
 		(uuid "5531c9f8-7743-43c7-90a2-e9beb3acfe20")
+	)
+	(hierarchical_label "RX_2"
+		(shape input)
+		(at 170.18 102.87 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "60fae5d4-9c2e-40b8-b2fa-730e7a941667")
 	)
 	(hierarchical_label "3.3V"
 		(shape input)
@@ -2909,7 +2887,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2441ad87-8e1a-440e-847a-2112a7fe906b")
-		(property "Reference" "#PWR012"
+		(property "Reference" "#PWR042"
 			(at 114.3 97.79 0)
 			(effects
 				(font
@@ -2959,7 +2937,7 @@
 		(instances
 			(project "Spinne_Werkstatt"
 				(path "/63f5a8da-c9e8-4b26-9a17-2dbcdac59688/dd117b6c-f700-4482-bafb-8749ed8805b3"
-					(reference "#PWR012")
+					(reference "#PWR042")
 					(unit 1)
 				)
 			)
@@ -3113,7 +3091,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "775ac983-15e6-4eda-bdb9-9600d38c63e0")
-		(property "Reference" "#PWR08"
+		(property "Reference" "#PWR045"
 			(at 243.205 139.065 0)
 			(effects
 				(font
@@ -3163,7 +3141,7 @@
 		(instances
 			(project "Spinne_Werkstatt"
 				(path "/63f5a8da-c9e8-4b26-9a17-2dbcdac59688/dd117b6c-f700-4482-bafb-8749ed8805b3"
-					(reference "#PWR08")
+					(reference "#PWR045")
 					(unit 1)
 				)
 			)
@@ -3178,7 +3156,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "96cf99fe-efd3-40c7-8852-0e5c98244691")
-		(property "Reference" "#PWR015"
+		(property "Reference" "#PWR043"
 			(at 149.86 152.4 0)
 			(effects
 				(font
@@ -3228,7 +3206,7 @@
 		(instances
 			(project "Spinne_Werkstatt"
 				(path "/63f5a8da-c9e8-4b26-9a17-2dbcdac59688/dd117b6c-f700-4482-bafb-8749ed8805b3"
-					(reference "#PWR015")
+					(reference "#PWR043")
 					(unit 1)
 				)
 			)
@@ -3495,7 +3473,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b1b69dfb-9449-4086-8a1f-37be560e0ea3")
-		(property "Reference" "Status_RD1"
+		(property "Reference" "Status_RD2"
 			(at 229.235 102.2349 0)
 			(effects
 				(font
@@ -3549,7 +3527,7 @@
 		(instances
 			(project "Spinne_Werkstatt"
 				(path "/63f5a8da-c9e8-4b26-9a17-2dbcdac59688/dd117b6c-f700-4482-bafb-8749ed8805b3"
-					(reference "Status_RD1")
+					(reference "Status_RD2")
 					(unit 1)
 				)
 			)
@@ -3635,7 +3613,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c24079d5-8d67-4482-ad62-5aec0aab9ce7")
-		(property "Reference" "#PWR04"
+		(property "Reference" "#PWR044"
 			(at 226.695 139.065 0)
 			(effects
 				(font
@@ -3685,7 +3663,7 @@
 		(instances
 			(project "Spinne_Werkstatt"
 				(path "/63f5a8da-c9e8-4b26-9a17-2dbcdac59688/dd117b6c-f700-4482-bafb-8749ed8805b3"
-					(reference "#PWR04")
+					(reference "#PWR044")
 					(unit 1)
 				)
 			)
@@ -3841,7 +3819,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fbcc7023-a619-484a-8c1a-b08818d0b299")
-		(property "Reference" "#PWR011"
+		(property "Reference" "#PWR041"
 			(at 106.68 97.79 0)
 			(effects
 				(font
@@ -3891,7 +3869,7 @@
 		(instances
 			(project "Spinne_Werkstatt"
 				(path "/63f5a8da-c9e8-4b26-9a17-2dbcdac59688/dd117b6c-f700-4482-bafb-8749ed8805b3"
-					(reference "#PWR011")
+					(reference "#PWR041")
 					(unit 1)
 				)
 			)

@@ -1,4 +1,4 @@
-24761769776316084
+24780951742633571
 Audio_Module
 Reverb_BTDR-1H
 Digital Reverberation Unit, http://www.belton.co.kr/inc/downfile.php?seq=17&file=pdf (footprint from http://www.uk-electronic.de/PDF/BTDR-1.pdf)
@@ -99575,6 +99575,13 @@ Oszilloskop
 10
 5
 bulme_footprints
+SHK20Q_233
+FUSE HOLDER{return}{return}5 x 20 mm, SH contact, E1207 Buerklin 46G6061
+
+0
+4
+2
+bulme_footprints
 SODFL1006X40N
 SOD-923 CASE 514AB
 Diode
@@ -99582,12 +99589,33 @@ Diode
 2
 2
 bulme_footprints
+SOIC127P600X175-14N
+D (-R-PDSO-G14)
+Integrated Circuit
+0
+14
+14
+bulme_footprints
+SOP65P640X120-14N
+PW0014A
+Integrated Circuit
+0
+14
+14
+bulme_footprints
 SOP65P640X120-16N
 PW0016A
 Integrated Circuit
 0
 16
 16
+bulme_footprints
+SOP65P640X120-20N
+PW
+Integrated Circuit
+0
+20
+20
 bulme_footprints
 SOP254P1016X460-8N
 LTV-826S
@@ -99616,3 +99644,52 @@ esp32_dev
 0
 38
 38
+jst
+JST-XH-02-PACKAGE-LONG-PAD
+JST XH Connector Long Pads (Package){return}{return}Wire to board connector.  Pitch: 2,54 mm, (0.100"){return}{return}Number of pins: 2  Created by Rembrandt Electronics{return}{return}www.rembrandtelectronics.com
+
+0
+2
+2
+jst
+JST-XH-03-PACKAGE-LONG-PAD
+JST XH Connector Long Pads (Package){return}{return}Wire to board connector.  Pitch: 2,54 mm, (0.100"){return}{return}Number of pins: 3  Created by Rembrandt Electronics{return}{return}www.rembrandtelectronics.com
+
+0
+3
+3
+jst
+JST-XH-04-PACKAGE-LONG-PAD
+JST XH Connector Long Pads (Package){return}{return}Wire to board connector.  Pitch: 2,54 mm, (0.100"){return}{return}Number of pins: 4  Created by Rembrandt Electronics{return}{return}www.rembrandtelectronics.com
+
+0
+4
+4
+jst
+JST-XH-05-PACKAGE-LONG-PAD
+JST XH Connector Long Pads (Package){return}{return}Wire to board connector.  Pitch: 2,54 mm, (0.100"){return}{return}Number of pins: 5  Created by Rembrandt Electronics{return}{return}www.rembrandtelectronics.com
+
+0
+5
+5
+jst
+JST-XH-06-PACKAGE-LONG-PAD
+JST XH Connector Long Pads (Package){return}{return}Wire to board connector.  Pitch: 2,54 mm, (0.100"){return}{return}Number of pins: 6  Created by Rembrandt Electronics{return}{return}www.rembrandtelectronics.com
+
+0
+6
+6
+jst
+JST-XH-07-PACKAGE-LONG-PAD
+JST XH Connector Long Pads (Package){return}{return}Wire to board connector.  Pitch: 2,54 mm, (0.100"){return}{return}Number of pins: 7  Created by Rembrandt Electronics{return}{return}www.rembrandtelectronics.com
+
+0
+7
+7
+jst
+JST-XH-08-PACKAGE-LONG-PAD
+JST XH Connector Long Pads (Package){return}{return}Wire to board connector.  Pitch: 2,54 mm, (0.100"){return}{return}Number of pins: 8  Created by Rembrandt Electronics{return}{return}www.rembrandtelectronics.com
+
+0
+8
+8

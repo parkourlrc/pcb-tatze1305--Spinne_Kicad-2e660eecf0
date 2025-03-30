@@ -1169,11 +1169,31 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "UART: PI --> ESP\n	PIN 10:RX --> IO 17\n	PIN 8:TX  --> IO 16\n\nRST: PI --> ESP\n	PIN 12 --> EN"
+		(exclude_from_sim no)
+		(at 133.0452 44.196 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "ebbf67e9-47fe-4a7e-bb8d-cb9f137975d8")
+	)
 	(junction
 		(at 165.735 125.095)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5d3e35bd-3ea4-40c9-9cde-6a5858a9ee2a")
+	)
+	(wire
+		(pts
+			(xy 107.95 86.995) (xy 112.395 86.995)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2513fc23-92b1-401b-bdff-4ac1ccc64e6d")
 	)
 	(wire
 		(pts
@@ -1245,6 +1265,17 @@
 		)
 		(uuid "ac4b0006-ff32-4f0b-8558-4af32dcf27f3")
 	)
+	(hierarchical_label "RST"
+		(shape input)
+		(at 107.95 86.995 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7ebeaf12-c6bd-4f02-a155-36b5180fdbf0")
+	)
 	(hierarchical_label "RX"
 		(shape input)
 		(at 165.735 79.375 0)
@@ -1288,7 +1319,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1ddcbbbf-fbee-469c-8a99-40e52e19906b")
-		(property "Reference" "U1"
+		(property "Reference" "U3"
 			(at 137.795 59.055 0)
 			(effects
 				(font
@@ -1609,7 +1640,7 @@
 		(instances
 			(project "Spinne_Werkstatt"
 				(path "/63f5a8da-c9e8-4b26-9a17-2dbcdac59688/b581cbc1-79d8-450b-8d05-e6f68d181d8f"
-					(reference "U1")
+					(reference "U3")
 					(unit 1)
 				)
 			)
@@ -1625,7 +1656,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8393b3ba-0036-4c90-bafa-28bae050dc64")
-		(property "Reference" "#PWR032"
+		(property "Reference" "#PWR046"
 			(at 165.735 133.985 0)
 			(effects
 				(font
@@ -1675,7 +1706,7 @@
 		(instances
 			(project ""
 				(path "/63f5a8da-c9e8-4b26-9a17-2dbcdac59688/b581cbc1-79d8-450b-8d05-e6f68d181d8f"
-					(reference "#PWR032")
+					(reference "#PWR046")
 					(unit 1)
 				)
 			)
