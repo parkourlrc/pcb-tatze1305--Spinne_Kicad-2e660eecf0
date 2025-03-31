@@ -1335,7 +1335,7 @@
 				)
 			)
 		)
-		(property "Footprint" "bulme_footprints:MODULE_RASPBERRY_PI_4B_4GB"
+		(property "Footprint" "RASPBERRY_PI_4B_4GB:MODULE_RASPBERRY_PI_4B_4GB"
 			(at 137.795 97.155 0)
 			(effects
 				(font
