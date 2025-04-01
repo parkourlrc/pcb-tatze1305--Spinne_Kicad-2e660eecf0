@@ -1169,6 +1169,16 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "TODO\n"
+		(exclude_from_sim no)
+		(at 99.695 86.995 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "05e224bc-03d3-4348-945c-ae23c1584e0d")
+	)
 	(text "UART: PI --> ESP\n	PIN 10:RX --> IO 17\n	PIN 8:TX  --> IO 16\n\nRST: PI --> ESP\n	PIN 12 --> EN"
 		(exclude_from_sim no)
 		(at 133.0452 44.196 0)
@@ -1185,15 +1195,27 @@
 		(color 0 0 0 0)
 		(uuid "5d3e35bd-3ea4-40c9-9cde-6a5858a9ee2a")
 	)
+	(no_connect
+		(at 107.95 97.155)
+		(uuid "4bc9a8f5-b0e4-4559-ae93-21d416d33d52")
+	)
+	(no_connect
+		(at 107.95 86.995)
+		(uuid "73983549-b32d-473e-9a4b-650da9cb2f68")
+	)
+	(no_connect
+		(at 107.95 94.615)
+		(uuid "e5d29b1b-3d38-4e72-9ab9-b7cafc47ad04")
+	)
 	(wire
 		(pts
-			(xy 107.95 86.995) (xy 112.395 86.995)
+			(xy 107.95 92.075) (xy 112.395 92.075)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "2513fc23-92b1-401b-bdff-4ac1ccc64e6d")
+		(uuid "085986c5-bfb1-49a4-88d3-ea14d70cba96")
 	)
 	(wire
 		(pts
@@ -1265,6 +1287,38 @@
 		)
 		(uuid "ac4b0006-ff32-4f0b-8558-4af32dcf27f3")
 	)
+	(wire
+		(pts
+			(xy 107.95 89.535) (xy 112.395 89.535)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d42edb7e-82ac-43f2-aba6-21dcb38ae846")
+	)
+	(hierarchical_label "ECHO_1"
+		(shape input)
+		(at 107.95 89.535 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1bf9af40-acbc-402c-967f-a2092ece2f96")
+	)
+	(hierarchical_label "TRIGGER_2"
+		(shape input)
+		(at 107.95 97.155 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7e7d97cf-57d4-48e9-99f4-e43e947d47ce")
+	)
 	(hierarchical_label "RST"
 		(shape input)
 		(at 107.95 86.995 180)
@@ -1297,6 +1351,28 @@
 			(justify left)
 		)
 		(uuid "b4a388c3-09fb-4a9b-91f5-c83696feef9a")
+	)
+	(hierarchical_label "TRIGGER_1"
+		(shape input)
+		(at 107.95 92.075 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c846f08b-d938-47cb-9fa8-328b28550c3c")
+	)
+	(hierarchical_label "ECHO_2"
+		(shape input)
+		(at 107.95 94.615 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e35efde3-cbdb-4fa4-97bb-1ec4495523f8")
 	)
 	(hierarchical_label "5V"
 		(shape input)
@@ -1335,7 +1411,7 @@
 				)
 			)
 		)
-		(property "Footprint" "RASPBERRY_PI_4B_4GB:MODULE_RASPBERRY_PI_4B_4GB"
+		(property "Footprint" "bulme_footprints:MODULE_RASPBERRY_PI_4B_4GB"
 			(at 137.795 97.155 0)
 			(effects
 				(font
@@ -1656,7 +1732,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8393b3ba-0036-4c90-bafa-28bae050dc64")
-		(property "Reference" "#PWR046"
+		(property "Reference" "#PWR050"
 			(at 165.735 133.985 0)
 			(effects
 				(font
@@ -1706,7 +1782,7 @@
 		(instances
 			(project ""
 				(path "/63f5a8da-c9e8-4b26-9a17-2dbcdac59688/b581cbc1-79d8-450b-8d05-e6f68d181d8f"
-					(reference "#PWR046")
+					(reference "#PWR050")
 					(unit 1)
 				)
 			)

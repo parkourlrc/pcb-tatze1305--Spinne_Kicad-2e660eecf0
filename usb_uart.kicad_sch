@@ -1468,7 +1468,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "33bb3468-ab35-4d0f-957f-5e034a359435")
-		(property "Reference" "#PWR020"
+		(property "Reference" "#PWR025"
 			(at 109.22 123.825 0)
 			(effects
 				(font
@@ -1518,7 +1518,7 @@
 		(instances
 			(project "Spinne_Werkstatt"
 				(path "/63f5a8da-c9e8-4b26-9a17-2dbcdac59688/a7ada917-8bb8-4ac2-bcd7-a57bcc611db9"
-					(reference "#PWR020")
+					(reference "#PWR025")
 					(unit 1)
 				)
 			)
@@ -1534,7 +1534,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "706278bb-b2f6-4446-851a-e9708602dec5")
-		(property "Reference" "#PWR021"
+		(property "Reference" "#PWR026"
 			(at 135.89 123.825 0)
 			(effects
 				(font
@@ -1584,7 +1584,7 @@
 		(instances
 			(project ""
 				(path "/63f5a8da-c9e8-4b26-9a17-2dbcdac59688/a7ada917-8bb8-4ac2-bcd7-a57bcc611db9"
-					(reference "#PWR021")
+					(reference "#PWR026")
 					(unit 1)
 				)
 			)

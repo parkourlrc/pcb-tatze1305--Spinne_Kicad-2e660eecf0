@@ -48,7 +48,7 @@
         "silk_text_thickness": 0.1,
         "silk_text_upright": false,
         "zones": {
-          "min_clearance": 0.508
+          "min_clearance": 1.0
         }
       },
       "diff_pair_dimensions": [
@@ -193,6 +193,7 @@
         0.381,
         0.508,
         0.762,
+        1.524,
         1.7
       ],
       "tuning_pattern_settings": {
@@ -507,7 +508,7 @@
       "gencad": "",
       "idf": "",
       "netlist": "",
-      "plot": "PDF/",
+      "plot": "gerber/",
       "pos_files": "",
       "specctra_dsn": "PDF/Spinne_Werkstatt.dsn",
       "step": "",
@@ -725,6 +726,14 @@
     [
       "ac6ea8df-d6a1-4a13-b429-fead2a01d00c",
       "LS_to_JST3"
+    ],
+    [
+      "4b1c3581-a5f9-4687-843f-8523528a5a68",
+      "Gyro_Sensor"
+    ],
+    [
+      "66c631cd-9fbc-4cf4-b507-021368d7dd25",
+      "SubSonic_Sensor"
     ]
   ],
   "text_variables": {}

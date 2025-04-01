@@ -1572,7 +1572,7 @@
 	)
 	(wire
 		(pts
-			(xy 255.905 122.555) (xy 255.905 132.715)
+			(xy 272.415 122.555) (xy 272.415 132.715)
 		)
 		(stroke
 			(width 0)
@@ -1599,6 +1599,16 @@
 			(type default)
 		)
 		(uuid "2156a963-7a24-4aea-bf50-776d985b0436")
+	)
+	(wire
+		(pts
+			(xy 226.695 122.555) (xy 226.695 132.715)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "28d446b8-336c-4429-ae7f-51f43949f549")
 	)
 	(wire
 		(pts
@@ -1712,7 +1722,7 @@
 	)
 	(wire
 		(pts
-			(xy 255.905 107.315) (xy 255.905 114.935)
+			(xy 272.415 107.315) (xy 272.415 114.935)
 		)
 		(stroke
 			(width 0)
@@ -1722,7 +1732,7 @@
 	)
 	(wire
 		(pts
-			(xy 255.905 95.885) (xy 255.905 99.695)
+			(xy 272.415 95.885) (xy 272.415 99.695)
 		)
 		(stroke
 			(width 0)
@@ -1739,16 +1749,6 @@
 			(type default)
 		)
 		(uuid "6ba87c89-b4a2-41f3-8717-d65d8c936cc7")
-	)
-	(wire
-		(pts
-			(xy 226.695 122.555) (xy 226.695 132.715)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6fbf9d70-6d99-4a4d-b65c-9354705e7845")
 	)
 	(wire
 		(pts
@@ -2102,28 +2102,6 @@
 			)
 		)
 	)
-	(global_label "pin36"
-		(shape bidirectional)
-		(at 170.18 115.57 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "12c12f09-175a-4d8a-a482-ad936cd1f41c")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 179.5983 115.57 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
 	(global_label "pin8"
 		(shape bidirectional)
 		(at 170.18 128.27 0)
@@ -2148,7 +2126,7 @@
 	)
 	(global_label "pin24"
 		(shape bidirectional)
-		(at 255.905 95.885 90)
+		(at 272.415 95.885 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2158,7 +2136,7 @@
 		)
 		(uuid "2c747586-d9ab-4b85-987f-e98cc6be127c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 255.905 86.4667 90)
+			(at 272.415 86.4667 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2498,28 +2476,6 @@
 			)
 		)
 	)
-	(global_label "pin33"
-		(shape bidirectional)
-		(at 170.18 113.03 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "8a92cb3e-5fcf-42d1-bea3-6a1b75e82206")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 179.5983 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
 	(global_label "pin23"
 		(shape bidirectional)
 		(at 170.18 100.33 0)
@@ -2763,6 +2719,28 @@
 		)
 		(uuid "60fae5d4-9c2e-40b8-b2fa-730e7a941667")
 	)
+	(hierarchical_label "SCL"
+		(shape input)
+		(at 170.18 115.57 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6a72f61c-b13d-4e8f-9637-86e5171ec61e")
+	)
+	(hierarchical_label "SDA"
+		(shape input)
+		(at 170.18 113.03 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7087cf4f-a54f-4fc1-b9c8-67264e589900")
+	)
 	(hierarchical_label "3.3V"
 		(shape input)
 		(at 124.46 64.77 90)
@@ -2809,16 +2787,16 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 255.905 118.745 90)
+		(at 272.415 118.745 90)
 		(unit 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom no)
 		(on_board no)
-		(dnp yes)
+		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "11fe3892-bc37-43b5-b33b-86c558606daf")
 		(property "Reference" "Onboard_D1"
-			(at 259.715 119.0624 90)
+			(at 276.225 119.0624 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2827,7 +2805,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 259.715 121.6024 90)
+			(at 276.225 121.6024 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2836,7 +2814,7 @@
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_1206_3216Metric_Pad1.42x1.75mm_HandSolder"
-			(at 255.905 118.745 0)
+			(at 272.415 118.745 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2845,7 +2823,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 255.905 118.745 0)
+			(at 272.415 118.745 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2854,7 +2832,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 255.905 118.745 0)
+			(at 272.415 118.745 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2887,7 +2865,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2441ad87-8e1a-440e-847a-2112a7fe906b")
-		(property "Reference" "#PWR042"
+		(property "Reference" "#PWR046"
 			(at 114.3 97.79 0)
 			(effects
 				(font
@@ -2937,7 +2915,7 @@
 		(instances
 			(project "Spinne_Werkstatt"
 				(path "/63f5a8da-c9e8-4b26-9a17-2dbcdac59688/dd117b6c-f700-4482-bafb-8749ed8805b3"
-					(reference "#PWR042")
+					(reference "#PWR046")
 					(unit 1)
 				)
 			)
@@ -3083,16 +3061,16 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 255.905 132.715 0)
+		(at 272.415 132.715 0)
 		(unit 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom no)
 		(on_board no)
-		(dnp yes)
+		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "775ac983-15e6-4eda-bdb9-9600d38c63e0")
-		(property "Reference" "#PWR045"
-			(at 255.905 139.065 0)
+		(property "Reference" "#PWR049"
+			(at 272.415 139.065 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3101,7 +3079,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 255.905 137.795 0)
+			(at 272.415 137.795 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3109,7 +3087,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 255.905 132.715 0)
+			(at 272.415 132.715 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3118,7 +3096,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 255.905 132.715 0)
+			(at 272.415 132.715 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3127,7 +3105,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 255.905 132.715 0)
+			(at 272.415 132.715 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3141,7 +3119,7 @@
 		(instances
 			(project "Spinne_Werkstatt"
 				(path "/63f5a8da-c9e8-4b26-9a17-2dbcdac59688/dd117b6c-f700-4482-bafb-8749ed8805b3"
-					(reference "#PWR045")
+					(reference "#PWR049")
 					(unit 1)
 				)
 			)
@@ -3156,7 +3134,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "96cf99fe-efd3-40c7-8852-0e5c98244691")
-		(property "Reference" "#PWR043"
+		(property "Reference" "#PWR047"
 			(at 149.86 152.4 0)
 			(effects
 				(font
@@ -3206,7 +3184,7 @@
 		(instances
 			(project "Spinne_Werkstatt"
 				(path "/63f5a8da-c9e8-4b26-9a17-2dbcdac59688/dd117b6c-f700-4482-bafb-8749ed8805b3"
-					(reference "#PWR043")
+					(reference "#PWR047")
 					(unit 1)
 				)
 			)
@@ -3613,7 +3591,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c24079d5-8d67-4482-ad62-5aec0aab9ce7")
-		(property "Reference" "#PWR044"
+		(property "Reference" "#PWR048"
 			(at 226.695 139.065 0)
 			(effects
 				(font
@@ -3663,7 +3641,7 @@
 		(instances
 			(project "Spinne_Werkstatt"
 				(path "/63f5a8da-c9e8-4b26-9a17-2dbcdac59688/dd117b6c-f700-4482-bafb-8749ed8805b3"
-					(reference "#PWR044")
+					(reference "#PWR048")
 					(unit 1)
 				)
 			)
@@ -3741,16 +3719,16 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 255.905 103.505 0)
+		(at 272.415 103.505 0)
 		(unit 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom no)
 		(on_board no)
-		(dnp yes)
+		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e60e7297-05c1-4997-8648-dbc1ca1dfbc4")
 		(property "Reference" "Onboard_RD1"
-			(at 258.445 102.2349 0)
+			(at 274.955 102.2349 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3759,7 +3737,7 @@
 			)
 		)
 		(property "Value" "100"
-			(at 258.445 104.7749 0)
+			(at 274.955 104.7749 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3768,7 +3746,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 254.127 103.505 90)
+			(at 270.637 103.505 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3777,7 +3755,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 255.905 103.505 0)
+			(at 272.415 103.505 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3786,7 +3764,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 255.905 103.505 0)
+			(at 272.415 103.505 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3819,7 +3797,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fbcc7023-a619-484a-8c1a-b08818d0b299")
-		(property "Reference" "#PWR041"
+		(property "Reference" "#PWR045"
 			(at 106.68 97.79 0)
 			(effects
 				(font
@@ -3869,7 +3847,7 @@
 		(instances
 			(project "Spinne_Werkstatt"
 				(path "/63f5a8da-c9e8-4b26-9a17-2dbcdac59688/dd117b6c-f700-4482-bafb-8749ed8805b3"
-					(reference "#PWR041")
+					(reference "#PWR045")
 					(unit 1)
 				)
 			)
