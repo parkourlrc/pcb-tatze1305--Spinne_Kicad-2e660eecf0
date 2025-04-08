@@ -1147,32 +1147,32 @@
 		)
 	)
 	(junction
-		(at 107.315 137.16)
+		(at 111.76 119.38)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "46cddd73-950e-4aef-a1bc-2b772e5b2dae")
 	)
 	(junction
-		(at 145.415 96.52)
+		(at 149.86 78.74)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5d15c7a6-63a3-47df-93f6-d1e86e84edf1")
 	)
 	(junction
-		(at 145.415 137.16)
+		(at 149.86 119.38)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b86040b2-9544-42d9-acaa-c8cd906afc67")
 	)
 	(junction
-		(at 107.315 96.52)
+		(at 111.76 78.74)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bb35954f-21cc-4181-a83b-ec6fb803654b")
 	)
 	(wire
 		(pts
-			(xy 140.335 101.6) (xy 149.86 101.6)
+			(xy 144.78 83.82) (xy 154.305 83.82)
 		)
 		(stroke
 			(width 0)
@@ -1182,7 +1182,7 @@
 	)
 	(wire
 		(pts
-			(xy 145.415 96.52) (xy 148.59 96.52)
+			(xy 149.86 78.74) (xy 153.035 78.74)
 		)
 		(stroke
 			(width 0)
@@ -1192,7 +1192,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 111.76) (xy 112.395 111.76)
+			(xy 113.665 93.98) (xy 116.84 93.98)
 		)
 		(stroke
 			(width 0)
@@ -1202,7 +1202,7 @@
 	)
 	(wire
 		(pts
-			(xy 156.845 96.52) (xy 153.67 96.52)
+			(xy 161.29 78.74) (xy 158.115 78.74)
 		)
 		(stroke
 			(width 0)
@@ -1212,7 +1212,7 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 135.89) (xy 193.675 135.89)
+			(xy 193.675 118.11) (xy 198.12 118.11)
 		)
 		(stroke
 			(width 0)
@@ -1222,7 +1222,7 @@
 	)
 	(wire
 		(pts
-			(xy 140.335 137.16) (xy 145.415 137.16)
+			(xy 144.78 119.38) (xy 149.86 119.38)
 		)
 		(stroke
 			(width 0)
@@ -1232,7 +1232,7 @@
 	)
 	(wire
 		(pts
-			(xy 145.415 137.16) (xy 148.59 137.16)
+			(xy 149.86 119.38) (xy 153.035 119.38)
 		)
 		(stroke
 			(width 0)
@@ -1242,7 +1242,7 @@
 	)
 	(wire
 		(pts
-			(xy 140.335 111.76) (xy 142.24 111.76)
+			(xy 144.78 93.98) (xy 146.685 93.98)
 		)
 		(stroke
 			(width 0)
@@ -1252,7 +1252,7 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 154.94) (xy 193.675 154.94)
+			(xy 193.675 137.16) (xy 198.12 137.16)
 		)
 		(stroke
 			(width 0)
@@ -1262,7 +1262,7 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 152.4) (xy 193.675 152.4)
+			(xy 193.675 134.62) (xy 198.12 134.62)
 		)
 		(stroke
 			(width 0)
@@ -1272,7 +1272,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 114.3) (xy 109.22 111.76)
+			(xy 113.665 96.52) (xy 113.665 93.98)
 		)
 		(stroke
 			(width 0)
@@ -1282,7 +1282,7 @@
 	)
 	(wire
 		(pts
-			(xy 107.315 101.6) (xy 112.395 101.6)
+			(xy 111.76 83.82) (xy 116.84 83.82)
 		)
 		(stroke
 			(width 0)
@@ -1292,7 +1292,7 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 111.125) (xy 198.755 111.125)
+			(xy 193.675 93.345) (xy 203.2 93.345)
 		)
 		(stroke
 			(width 0)
@@ -1302,7 +1302,7 @@
 	)
 	(wire
 		(pts
-			(xy 140.335 144.78) (xy 149.86 144.78)
+			(xy 144.78 127) (xy 154.305 127)
 		)
 		(stroke
 			(width 0)
@@ -1312,7 +1312,7 @@
 	)
 	(wire
 		(pts
-			(xy 107.315 144.78) (xy 112.395 144.78)
+			(xy 111.76 127) (xy 116.84 127)
 		)
 		(stroke
 			(width 0)
@@ -1322,7 +1322,7 @@
 	)
 	(wire
 		(pts
-			(xy 140.335 104.14) (xy 149.86 104.14)
+			(xy 144.78 86.36) (xy 154.305 86.36)
 		)
 		(stroke
 			(width 0)
@@ -1332,7 +1332,7 @@
 	)
 	(wire
 		(pts
-			(xy 140.335 139.7) (xy 149.86 139.7)
+			(xy 144.78 121.92) (xy 154.305 121.92)
 		)
 		(stroke
 			(width 0)
@@ -1342,7 +1342,7 @@
 	)
 	(wire
 		(pts
-			(xy 140.335 106.68) (xy 149.86 106.68)
+			(xy 144.78 88.9) (xy 154.305 88.9)
 		)
 		(stroke
 			(width 0)
@@ -1352,7 +1352,7 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 103.505) (xy 198.755 103.505)
+			(xy 193.675 85.725) (xy 203.2 85.725)
 		)
 		(stroke
 			(width 0)
@@ -1362,7 +1362,7 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 137.16) (xy 107.315 137.16)
+			(xy 108.585 119.38) (xy 111.76 119.38)
 		)
 		(stroke
 			(width 0)
@@ -1372,7 +1372,7 @@
 	)
 	(wire
 		(pts
-			(xy 107.315 96.52) (xy 107.315 93.345)
+			(xy 111.76 78.74) (xy 111.76 75.565)
 		)
 		(stroke
 			(width 0)
@@ -1382,7 +1382,7 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 149.86) (xy 193.675 149.86)
+			(xy 193.675 132.08) (xy 198.12 132.08)
 		)
 		(stroke
 			(width 0)
@@ -1392,7 +1392,7 @@
 	)
 	(wire
 		(pts
-			(xy 107.315 99.06) (xy 112.395 99.06)
+			(xy 111.76 81.28) (xy 116.84 81.28)
 		)
 		(stroke
 			(width 0)
@@ -1402,7 +1402,7 @@
 	)
 	(wire
 		(pts
-			(xy 145.415 137.16) (xy 145.415 133.985)
+			(xy 149.86 119.38) (xy 149.86 116.205)
 		)
 		(stroke
 			(width 0)
@@ -1412,7 +1412,7 @@
 	)
 	(wire
 		(pts
-			(xy 145.415 96.52) (xy 145.415 93.345)
+			(xy 149.86 78.74) (xy 149.86 75.565)
 		)
 		(stroke
 			(width 0)
@@ -1422,7 +1422,7 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 96.52) (xy 107.315 96.52)
+			(xy 108.585 78.74) (xy 111.76 78.74)
 		)
 		(stroke
 			(width 0)
@@ -1432,7 +1432,7 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 100.965) (xy 198.755 100.965)
+			(xy 193.675 83.185) (xy 203.2 83.185)
 		)
 		(stroke
 			(width 0)
@@ -1442,7 +1442,7 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 108.585) (xy 198.755 108.585)
+			(xy 193.675 90.805) (xy 203.2 90.805)
 		)
 		(stroke
 			(width 0)
@@ -1452,7 +1452,7 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 106.045) (xy 198.755 106.045)
+			(xy 193.675 88.265) (xy 203.2 88.265)
 		)
 		(stroke
 			(width 0)
@@ -1462,7 +1462,7 @@
 	)
 	(wire
 		(pts
-			(xy 140.335 96.52) (xy 145.415 96.52)
+			(xy 144.78 78.74) (xy 149.86 78.74)
 		)
 		(stroke
 			(width 0)
@@ -1472,7 +1472,7 @@
 	)
 	(wire
 		(pts
-			(xy 95.885 137.16) (xy 99.06 137.16)
+			(xy 100.33 119.38) (xy 103.505 119.38)
 		)
 		(stroke
 			(width 0)
@@ -1482,7 +1482,7 @@
 	)
 	(wire
 		(pts
-			(xy 156.845 137.16) (xy 153.67 137.16)
+			(xy 161.29 119.38) (xy 158.115 119.38)
 		)
 		(stroke
 			(width 0)
@@ -1492,7 +1492,7 @@
 	)
 	(wire
 		(pts
-			(xy 140.335 99.06) (xy 149.86 99.06)
+			(xy 144.78 81.28) (xy 154.305 81.28)
 		)
 		(stroke
 			(width 0)
@@ -1502,7 +1502,7 @@
 	)
 	(wire
 		(pts
-			(xy 107.315 137.16) (xy 107.315 133.985)
+			(xy 111.76 119.38) (xy 111.76 116.205)
 		)
 		(stroke
 			(width 0)
@@ -1512,7 +1512,7 @@
 	)
 	(wire
 		(pts
-			(xy 95.885 96.52) (xy 99.06 96.52)
+			(xy 100.33 78.74) (xy 103.505 78.74)
 		)
 		(stroke
 			(width 0)
@@ -1522,7 +1522,7 @@
 	)
 	(wire
 		(pts
-			(xy 107.315 106.68) (xy 112.395 106.68)
+			(xy 111.76 88.9) (xy 116.84 88.9)
 		)
 		(stroke
 			(width 0)
@@ -1532,7 +1532,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 152.4) (xy 112.395 152.4)
+			(xy 113.665 134.62) (xy 116.84 134.62)
 		)
 		(stroke
 			(width 0)
@@ -1542,7 +1542,7 @@
 	)
 	(wire
 		(pts
-			(xy 107.315 139.7) (xy 112.395 139.7)
+			(xy 111.76 121.92) (xy 116.84 121.92)
 		)
 		(stroke
 			(width 0)
@@ -1552,7 +1552,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 154.94) (xy 109.22 152.4)
+			(xy 113.665 137.16) (xy 113.665 134.62)
 		)
 		(stroke
 			(width 0)
@@ -1562,7 +1562,7 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 113.665) (xy 198.755 113.665)
+			(xy 193.675 95.885) (xy 203.2 95.885)
 		)
 		(stroke
 			(width 0)
@@ -1572,7 +1572,7 @@
 	)
 	(wire
 		(pts
-			(xy 140.335 152.4) (xy 142.24 152.4)
+			(xy 144.78 134.62) (xy 146.685 134.62)
 		)
 		(stroke
 			(width 0)
@@ -1582,7 +1582,7 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 133.35) (xy 193.675 133.35)
+			(xy 193.675 115.57) (xy 198.12 115.57)
 		)
 		(stroke
 			(width 0)
@@ -1592,7 +1592,7 @@
 	)
 	(wire
 		(pts
-			(xy 107.315 104.14) (xy 112.395 104.14)
+			(xy 111.76 86.36) (xy 116.84 86.36)
 		)
 		(stroke
 			(width 0)
@@ -1602,7 +1602,7 @@
 	)
 	(wire
 		(pts
-			(xy 112.395 137.16) (xy 107.315 137.16)
+			(xy 116.84 119.38) (xy 111.76 119.38)
 		)
 		(stroke
 			(width 0)
@@ -1612,7 +1612,7 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 138.43) (xy 193.675 138.43)
+			(xy 193.675 120.65) (xy 198.12 120.65)
 		)
 		(stroke
 			(width 0)
@@ -1622,7 +1622,7 @@
 	)
 	(wire
 		(pts
-			(xy 112.395 96.52) (xy 107.315 96.52)
+			(xy 116.84 78.74) (xy 111.76 78.74)
 		)
 		(stroke
 			(width 0)
@@ -1631,7 +1631,7 @@
 		(uuid "fd805000-eb77-428f-a61c-87eed6128d04")
 	)
 	(label "JST_ECHO_2"
-		(at 149.86 104.14 180)
+		(at 154.305 86.36 180)
 		(effects
 			(font
 				(size 0.762 0.762)
@@ -1641,7 +1641,7 @@
 		(uuid "11b03957-a69e-4322-b3d1-8008973cee1a")
 	)
 	(label "JST_TRIGGER_2"
-		(at 198.755 113.665 180)
+		(at 203.2 95.885 180)
 		(effects
 			(font
 				(size 0.762 0.762)
@@ -1651,7 +1651,7 @@
 		(uuid "1c4ec592-3d7f-49d5-9781-5c2063e9f9fa")
 	)
 	(label "JST_ECHO_1"
-		(at 198.755 100.965 180)
+		(at 203.2 83.185 180)
 		(effects
 			(font
 				(size 0.762 0.762)
@@ -1661,7 +1661,7 @@
 		(uuid "206a3156-a6b6-4e2e-85ac-72dec7396b51")
 	)
 	(label "Servo2"
-		(at 193.675 149.86 180)
+		(at 198.12 132.08 180)
 		(effects
 			(font
 				(size 0.762 0.762)
@@ -1671,7 +1671,7 @@
 		(uuid "2df3d093-e30b-4d53-9581-9da18e3093ee")
 	)
 	(label "Servo1"
-		(at 193.675 133.35 180)
+		(at 198.12 115.57 180)
 		(effects
 			(font
 				(size 0.762 0.762)
@@ -1681,7 +1681,7 @@
 		(uuid "31f9fdc6-8d5d-4d10-ac30-68b964f9c20e")
 	)
 	(label "JST_TRIGGER_1"
-		(at 149.86 101.6 180)
+		(at 154.305 83.82 180)
 		(effects
 			(font
 				(size 0.762 0.762)
@@ -1691,7 +1691,7 @@
 		(uuid "363caace-17a2-409c-bbc5-e613fc33e46f")
 	)
 	(label "Servo2"
-		(at 149.86 139.7 180)
+		(at 154.305 127 180)
 		(effects
 			(font
 				(size 0.762 0.762)
@@ -1701,7 +1701,7 @@
 		(uuid "4495f9e0-7b19-4f0f-911a-ee5c37f89690")
 	)
 	(label "JST_TRIGGER_1"
-		(at 198.755 103.505 180)
+		(at 203.2 85.725 180)
 		(effects
 			(font
 				(size 0.762 0.762)
@@ -1711,7 +1711,7 @@
 		(uuid "5d75d5de-43a1-4689-ab70-09c8be66422b")
 	)
 	(label "Servo1"
-		(at 149.86 144.78 180)
+		(at 154.305 121.92 180)
 		(effects
 			(font
 				(size 0.762 0.762)
@@ -1721,7 +1721,7 @@
 		(uuid "65d25d1a-754d-48b6-bb75-c2a479789cf3")
 	)
 	(label "JST_TRIGGER_2"
-		(at 149.86 106.68 180)
+		(at 154.305 88.9 180)
 		(effects
 			(font
 				(size 0.762 0.762)
@@ -1731,7 +1731,7 @@
 		(uuid "8d9d2eb2-dc91-4b65-808d-550a2321d802")
 	)
 	(label "JST_ECHO_1"
-		(at 149.86 99.06 180)
+		(at 154.305 81.28 180)
 		(effects
 			(font
 				(size 0.762 0.762)
@@ -1741,7 +1741,7 @@
 		(uuid "ab23e1d6-8cb7-4b1c-8973-6610632af521")
 	)
 	(label "JST_ECHO_2"
-		(at 198.755 111.125 180)
+		(at 203.2 93.345 180)
 		(effects
 			(font
 				(size 0.762 0.762)
@@ -1752,7 +1752,7 @@
 	)
 	(hierarchical_label "VCCA"
 		(shape input)
-		(at 107.315 93.345 90)
+		(at 111.76 75.565 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1763,7 +1763,7 @@
 	)
 	(hierarchical_label "ECHO_1_IN"
 		(shape input)
-		(at 107.315 99.06 180)
+		(at 111.76 81.28 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1774,7 +1774,7 @@
 	)
 	(hierarchical_label "SERVO2"
 		(shape input)
-		(at 107.315 144.78 180)
+		(at 111.76 127 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1785,7 +1785,7 @@
 	)
 	(hierarchical_label "VCCB"
 		(shape input)
-		(at 193.675 135.89 0)
+		(at 198.12 118.11 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1796,7 +1796,7 @@
 	)
 	(hierarchical_label "TRIGGER_2_IN"
 		(shape input)
-		(at 107.315 106.68 180)
+		(at 111.76 88.9 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1807,7 +1807,7 @@
 	)
 	(hierarchical_label "ECHO_2_IN"
 		(shape input)
-		(at 107.315 104.14 180)
+		(at 111.76 86.36 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1818,7 +1818,7 @@
 	)
 	(hierarchical_label "VCCA"
 		(shape input)
-		(at 107.315 133.985 90)
+		(at 111.76 116.205 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1829,7 +1829,7 @@
 	)
 	(hierarchical_label "VCCB"
 		(shape input)
-		(at 198.755 108.585 0)
+		(at 203.2 90.805 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1840,7 +1840,7 @@
 	)
 	(hierarchical_label "VCCB"
 		(shape input)
-		(at 145.415 93.345 90)
+		(at 149.86 75.565 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1851,7 +1851,7 @@
 	)
 	(hierarchical_label "VCCA"
 		(shape input)
-		(at 142.24 152.4 0)
+		(at 146.685 134.62 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1862,7 +1862,7 @@
 	)
 	(hierarchical_label "VCCA"
 		(shape input)
-		(at 142.24 111.76 0)
+		(at 146.685 93.98 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1873,7 +1873,7 @@
 	)
 	(hierarchical_label "VCCB"
 		(shape input)
-		(at 193.675 152.4 0)
+		(at 198.12 134.62 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1884,7 +1884,7 @@
 	)
 	(hierarchical_label "TRIGGER_1_IN"
 		(shape input)
-		(at 107.315 101.6 180)
+		(at 111.76 83.82 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1895,7 +1895,7 @@
 	)
 	(hierarchical_label "VCCB"
 		(shape input)
-		(at 145.415 133.985 90)
+		(at 149.86 116.205 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1906,7 +1906,7 @@
 	)
 	(hierarchical_label "SERVO1"
 		(shape input)
-		(at 107.315 139.7 180)
+		(at 111.76 121.92 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1917,7 +1917,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 198.755 106.045 90)
+		(at 203.2 88.265 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1926,7 +1926,7 @@
 		(fields_autoplaced yes)
 		(uuid "08868524-1c02-4e3d-9c10-780a67e95ef0")
 		(property "Reference" "#PWR072"
-			(at 205.105 106.045 0)
+			(at 209.55 88.265 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1935,7 +1935,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 201.93 106.0449 90)
+			(at 206.375 88.2649 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1944,7 +1944,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 198.755 106.045 0)
+			(at 203.2 88.265 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1953,7 +1953,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 198.755 106.045 0)
+			(at 203.2 88.265 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1962,7 +1962,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 198.755 106.045 0)
+			(at 203.2 88.265 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1984,7 +1984,7 @@
 	)
 	(symbol
 		(lib_id "bulme_schematics:TXS0104EDG4")
-		(at 112.395 96.52 0)
+		(at 116.84 78.74 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1993,7 +1993,7 @@
 		(fields_autoplaced yes)
 		(uuid "40cd258e-9ba8-4d3a-bbc4-8c5395225a38")
 		(property "Reference" "LS_SubSonic1"
-			(at 126.365 88.9 0)
+			(at 130.81 71.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2001,7 +2001,7 @@
 			)
 		)
 		(property "Value" "TXS0104EDG4"
-			(at 126.365 91.44 0)
+			(at 130.81 73.66 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2009,7 +2009,7 @@
 			)
 		)
 		(property "Footprint" "SOIC127P600X175-14N"
-			(at 136.525 191.44 0)
+			(at 140.97 173.66 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2019,7 +2019,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/txs0104e.pdf?ts=1633598697184&ref_url=https%253A%252F%252Fwww.google.com%252F"
-			(at 136.525 291.44 0)
+			(at 140.97 273.66 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2029,7 +2029,7 @@
 			)
 		)
 		(property "Description" "Translation - Voltage Levels 2B Bidir Vltg-Level Translator"
-			(at 112.395 96.52 0)
+			(at 116.84 78.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2038,7 +2038,7 @@
 			)
 		)
 		(property "Height" "1.75"
-			(at 136.525 491.44 0)
+			(at 140.97 473.66 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2048,7 +2048,7 @@
 			)
 		)
 		(property "Mouser Part Number" "595-TXS0104EDG4"
-			(at 136.525 591.44 0)
+			(at 140.97 573.66 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2058,7 +2058,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Texas-Instruments/TXS0104EDG4?qs=7kv20MEVUlj97jCBgZdxkQ%3D%3D"
-			(at 136.525 691.44 0)
+			(at 140.97 673.66 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2068,7 +2068,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "Texas Instruments"
-			(at 136.525 791.44 0)
+			(at 140.97 773.66 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2078,7 +2078,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "TXS0104EDG4"
-			(at 136.525 891.44 0)
+			(at 140.97 873.66 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2140,7 +2140,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 151.13 137.16 270)
+		(at 155.575 119.38 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2148,7 +2148,7 @@
 		(dnp no)
 		(uuid "5d33ea22-412b-4773-983a-f1f242b697a3")
 		(property "Reference" "C_LS_SERVO2"
-			(at 153.035 132.08 90)
+			(at 157.48 114.3 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2156,7 +2156,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 151.13 133.985 90)
+			(at 155.575 116.205 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2164,7 +2164,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
-			(at 151.13 137.16 0)
+			(at 155.575 119.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2173,7 +2173,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 151.13 137.16 0)
+			(at 155.575 119.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2182,7 +2182,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 151.13 137.16 0)
+			(at 155.575 119.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2207,7 +2207,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 95.885 96.52 270)
+		(at 100.33 78.74 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2215,7 +2215,7 @@
 		(dnp no)
 		(uuid "5e5b3ff6-259e-4a0b-bc7c-19be3370b00a")
 		(property "Reference" "#PWR064"
-			(at 89.535 96.52 0)
+			(at 93.98 78.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2224,7 +2224,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 92.71 98.425 0)
+			(at 97.155 80.645 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2233,7 +2233,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 95.885 96.52 0)
+			(at 100.33 78.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2242,7 +2242,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 95.885 96.52 0)
+			(at 100.33 78.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2251,7 +2251,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 95.885 96.52 0)
+			(at 100.33 78.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2273,15 +2273,15 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x06_Pin")
-		(at 184.15 106.045 0)
+		(at 188.595 88.265 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(uuid "68f20b5f-2a91-4a23-a455-93fe6565dd1a")
-		(property "Reference" "SubSonic1"
-			(at 191.135 95.25 0)
+		(property "Reference" "UltraSonic1"
+			(at 195.58 77.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2289,7 +2289,7 @@
 			)
 		)
 		(property "Value" "Conn_01x06_Pin"
-			(at 191.135 97.79 0)
+			(at 195.58 80.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2297,7 +2297,7 @@
 			)
 		)
 		(property "Footprint" "jst:JST-XH-06-PACKAGE-LONG-PAD"
-			(at 184.15 106.045 0)
+			(at 188.595 88.265 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2306,7 +2306,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 184.15 106.045 0)
+			(at 188.595 88.265 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2315,7 +2315,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x06, script generated"
-			(at 184.15 106.045 0)
+			(at 188.595 88.265 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2344,7 +2344,7 @@
 		(instances
 			(project "Spinne_Werkstatt"
 				(path "/63f5a8da-c9e8-4b26-9a17-2dbcdac59688/f1b2e8c4-92ef-46ac-bb73-2ffbb5d28933"
-					(reference "SubSonic1")
+					(reference "UltraSonic1")
 					(unit 1)
 				)
 			)
@@ -2352,7 +2352,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 193.675 138.43 90)
+		(at 198.12 120.65 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2361,7 +2361,7 @@
 		(fields_autoplaced yes)
 		(uuid "866d37f8-5434-4d4e-8e4f-eccda7864021")
 		(property "Reference" "#PWR070"
-			(at 200.025 138.43 0)
+			(at 204.47 120.65 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2370,7 +2370,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 197.485 138.4299 90)
+			(at 201.93 120.6499 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2379,7 +2379,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 193.675 138.43 0)
+			(at 198.12 120.65 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2388,7 +2388,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 193.675 138.43 0)
+			(at 198.12 120.65 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2397,7 +2397,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 193.675 138.43 0)
+			(at 198.12 120.65 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2419,7 +2419,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 109.22 114.3 0)
+		(at 113.665 96.52 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2428,7 +2428,7 @@
 		(fields_autoplaced yes)
 		(uuid "91ff657a-56c7-4a0a-918b-202ecf281270")
 		(property "Reference" "#PWR066"
-			(at 109.22 120.65 0)
+			(at 113.665 102.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2437,7 +2437,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 109.22 118.745 0)
+			(at 113.665 100.965 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2445,7 +2445,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 109.22 114.3 0)
+			(at 113.665 96.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2454,7 +2454,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 109.22 114.3 0)
+			(at 113.665 96.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2463,7 +2463,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 109.22 114.3 0)
+			(at 113.665 96.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2485,7 +2485,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 109.22 154.94 0)
+		(at 113.665 137.16 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2494,7 +2494,7 @@
 		(fields_autoplaced yes)
 		(uuid "9e2ffa6a-2896-444f-b71b-f4b76b21b711")
 		(property "Reference" "#PWR067"
-			(at 109.22 161.29 0)
+			(at 113.665 143.51 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2503,7 +2503,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 109.22 159.385 0)
+			(at 113.665 141.605 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2511,7 +2511,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 109.22 154.94 0)
+			(at 113.665 137.16 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2520,7 +2520,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 109.22 154.94 0)
+			(at 113.665 137.16 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2529,7 +2529,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 109.22 154.94 0)
+			(at 113.665 137.16 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2551,7 +2551,7 @@
 	)
 	(symbol
 		(lib_id "bulme_schematics:TXS0104EDG4")
-		(at 112.395 137.16 0)
+		(at 116.84 119.38 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2560,7 +2560,7 @@
 		(fields_autoplaced yes)
 		(uuid "9e9eb6bd-e55c-4149-9aec-8854205d397b")
 		(property "Reference" "LS_Servo1"
-			(at 126.365 129.54 0)
+			(at 130.81 111.76 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2568,7 +2568,7 @@
 			)
 		)
 		(property "Value" "TXS0104EDG4"
-			(at 126.365 132.08 0)
+			(at 130.81 114.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2576,7 +2576,7 @@
 			)
 		)
 		(property "Footprint" "SOIC127P600X175-14N"
-			(at 136.525 232.08 0)
+			(at 140.97 214.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2586,7 +2586,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/txs0104e.pdf?ts=1633598697184&ref_url=https%253A%252F%252Fwww.google.com%252F"
-			(at 136.525 332.08 0)
+			(at 140.97 314.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2596,7 +2596,7 @@
 			)
 		)
 		(property "Description" "Translation - Voltage Levels 2B Bidir Vltg-Level Translator"
-			(at 112.395 137.16 0)
+			(at 116.84 119.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2605,7 +2605,7 @@
 			)
 		)
 		(property "Height" "1.75"
-			(at 136.525 532.08 0)
+			(at 140.97 514.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2615,7 +2615,7 @@
 			)
 		)
 		(property "Mouser Part Number" "595-TXS0104EDG4"
-			(at 136.525 632.08 0)
+			(at 140.97 614.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2625,7 +2625,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Texas-Instruments/TXS0104EDG4?qs=7kv20MEVUlj97jCBgZdxkQ%3D%3D"
-			(at 136.525 732.08 0)
+			(at 140.97 714.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2635,7 +2635,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "Texas Instruments"
-			(at 136.525 832.08 0)
+			(at 140.97 814.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2645,7 +2645,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "TXS0104EDG4"
-			(at 136.525 932.08 0)
+			(at 140.97 914.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2707,7 +2707,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 156.845 96.52 90)
+		(at 161.29 78.74 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2715,7 +2715,7 @@
 		(dnp no)
 		(uuid "a42a0f7e-6aa3-405c-8960-7ab4aa6361b8")
 		(property "Reference" "#PWR068"
-			(at 163.195 96.52 0)
+			(at 167.64 78.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2724,7 +2724,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 160.655 94.615 0)
+			(at 165.1 76.835 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2733,7 +2733,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 156.845 96.52 0)
+			(at 161.29 78.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2742,7 +2742,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 156.845 96.52 0)
+			(at 161.29 78.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2751,7 +2751,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 156.845 96.52 0)
+			(at 161.29 78.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2773,7 +2773,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x03_Pin")
-		(at 184.15 152.4 0)
+		(at 188.595 134.62 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2781,7 +2781,7 @@
 		(dnp no)
 		(uuid "a6860dcd-5d01-4cf3-bbe8-46b40d980b97")
 		(property "Reference" "Servo2"
-			(at 191.135 144.145 0)
+			(at 195.58 126.365 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2789,7 +2789,7 @@
 			)
 		)
 		(property "Value" "Conn_01x03_Pin"
-			(at 191.135 146.685 0)
+			(at 195.58 128.905 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2797,7 +2797,7 @@
 			)
 		)
 		(property "Footprint" "jst:JST-XH-03-PACKAGE-LONG-PAD"
-			(at 184.15 152.4 0)
+			(at 188.595 134.62 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2806,7 +2806,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 184.15 152.4 0)
+			(at 188.595 134.62 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2815,7 +2815,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x03, script generated"
-			(at 184.15 152.4 0)
+			(at 188.595 134.62 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2843,7 +2843,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 101.6 96.52 90)
+		(at 106.045 78.74 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2851,7 +2851,7 @@
 		(dnp no)
 		(uuid "aca3d489-3a1e-44ac-b2a9-b916609ecb3e")
 		(property "Reference" "C_LS_SubSonic1"
-			(at 98.425 90.17 90)
+			(at 102.87 72.39 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2859,7 +2859,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 101.6063 92.71 90)
+			(at 106.0513 74.93 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2867,7 +2867,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
-			(at 101.6 96.52 0)
+			(at 106.045 78.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2876,7 +2876,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 101.6 96.52 0)
+			(at 106.045 78.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2885,7 +2885,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 101.6 96.52 0)
+			(at 106.045 78.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2910,7 +2910,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 151.13 96.52 270)
+		(at 155.575 78.74 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2918,7 +2918,7 @@
 		(dnp no)
 		(uuid "b1482347-52f0-4372-bd51-becd86dccdcf")
 		(property "Reference" "C_LS_SubSonic2"
-			(at 154.305 91.44 90)
+			(at 158.75 73.66 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2926,7 +2926,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 151.13 93.345 90)
+			(at 155.575 75.565 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2934,7 +2934,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
-			(at 151.13 96.52 0)
+			(at 155.575 78.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2943,7 +2943,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 151.13 96.52 0)
+			(at 155.575 78.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2952,7 +2952,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 151.13 96.52 0)
+			(at 155.575 78.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2977,7 +2977,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 95.885 137.16 270)
+		(at 100.33 119.38 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2985,7 +2985,7 @@
 		(dnp no)
 		(uuid "b5271f76-7f77-4d65-be88-34120379c39d")
 		(property "Reference" "#PWR065"
-			(at 89.535 137.16 0)
+			(at 93.98 119.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2994,7 +2994,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 92.71 139.065 0)
+			(at 97.155 121.285 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3003,7 +3003,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 95.885 137.16 0)
+			(at 100.33 119.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3012,7 +3012,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 95.885 137.16 0)
+			(at 100.33 119.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3021,7 +3021,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 95.885 137.16 0)
+			(at 100.33 119.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3043,7 +3043,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 101.6 137.16 90)
+		(at 106.045 119.38 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3051,7 +3051,7 @@
 		(dnp no)
 		(uuid "c7e9d8e4-0319-4da5-bd9b-6a453a952f2a")
 		(property "Reference" "C_LS_SERVO1"
-			(at 100.33 130.81 90)
+			(at 104.775 113.03 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3059,7 +3059,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 101.6063 133.35 90)
+			(at 106.0513 115.57 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3067,7 +3067,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
-			(at 101.6 137.16 0)
+			(at 106.045 119.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3076,7 +3076,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 101.6 137.16 0)
+			(at 106.045 119.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3085,7 +3085,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 101.6 137.16 0)
+			(at 106.045 119.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3110,7 +3110,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 156.845 137.16 90)
+		(at 161.29 119.38 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3118,7 +3118,7 @@
 		(dnp no)
 		(uuid "f37c26a9-c82d-4ab1-886c-4bccf5bb2bac")
 		(property "Reference" "#PWR069"
-			(at 163.195 137.16 0)
+			(at 167.64 119.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3127,7 +3127,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 160.655 135.255 0)
+			(at 165.1 117.475 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3136,7 +3136,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 156.845 137.16 0)
+			(at 161.29 119.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3145,7 +3145,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 156.845 137.16 0)
+			(at 161.29 119.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3154,7 +3154,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 156.845 137.16 0)
+			(at 161.29 119.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3176,7 +3176,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x03_Pin")
-		(at 184.15 135.89 0)
+		(at 188.595 118.11 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3184,7 +3184,7 @@
 		(dnp no)
 		(uuid "f4ffe06e-0ea5-4275-b25b-c751756a9c25")
 		(property "Reference" "Servo1"
-			(at 191.135 127.635 0)
+			(at 195.58 109.855 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3192,7 +3192,7 @@
 			)
 		)
 		(property "Value" "Conn_01x03_Pin"
-			(at 191.135 130.175 0)
+			(at 195.58 112.395 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3200,7 +3200,7 @@
 			)
 		)
 		(property "Footprint" "jst:JST-XH-03-PACKAGE-LONG-PAD"
-			(at 184.15 135.89 0)
+			(at 188.595 118.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3209,7 +3209,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 184.15 135.89 0)
+			(at 188.595 118.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3218,7 +3218,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x03, script generated"
-			(at 184.15 135.89 0)
+			(at 188.595 118.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3246,7 +3246,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 193.675 154.94 90)
+		(at 198.12 137.16 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3255,7 +3255,7 @@
 		(fields_autoplaced yes)
 		(uuid "fd6c21cf-9621-4849-8996-0fd9a54a0d1b")
 		(property "Reference" "#PWR071"
-			(at 200.025 154.94 0)
+			(at 204.47 137.16 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3264,7 +3264,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 197.485 154.9399 90)
+			(at 201.93 137.1599 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3273,7 +3273,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 193.675 154.94 0)
+			(at 198.12 137.16 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3282,7 +3282,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 193.675 154.94 0)
+			(at 198.12 137.16 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3291,7 +3291,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 193.675 154.94 0)
+			(at 198.12 137.16 0)
 			(effects
 				(font
 					(size 1.27 1.27)

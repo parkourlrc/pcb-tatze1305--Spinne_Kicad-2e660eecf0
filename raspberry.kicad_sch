@@ -1307,16 +1307,6 @@
 	)
 	(wire
 		(pts
-			(xy 107.95 120.015) (xy 112.395 120.015)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9cac9430-96b3-4589-abc7-19892c83c0be")
-	)
-	(wire
-		(pts
 			(xy 165.735 122.555) (xy 165.735 125.095)
 		)
 		(stroke
@@ -1324,6 +1314,16 @@
 			(type default)
 		)
 		(uuid "ac4b0006-ff32-4f0b-8558-4af32dcf27f3")
+	)
+	(wire
+		(pts
+			(xy 163.195 89.535) (xy 165.735 89.535)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f9acfde3-3516-49df-a02e-211402b33936")
 	)
 	(hierarchical_label "SERVO1"
 		(shape input)
@@ -1349,12 +1349,12 @@
 	)
 	(hierarchical_label "SERVO2"
 		(shape input)
-		(at 107.95 120.015 180)
+		(at 165.735 89.535 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "67bbb244-d31b-4c16-b6d6-4513b3b55d29")
 	)
@@ -1461,7 +1461,7 @@
 				)
 			)
 		)
-		(property "Footprint" "RASPBERRY_PI_4B_4GB:MODULE_RASPBERRY_PI_4B_4GB"
+		(property "Footprint" "bulme_footprints:MODULE_RASPBERRY_PI_4B_4GB"
 			(at 137.795 97.155 0)
 			(effects
 				(font

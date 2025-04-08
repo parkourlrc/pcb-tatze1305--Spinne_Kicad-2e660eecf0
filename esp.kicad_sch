@@ -1572,7 +1572,7 @@
 	)
 	(wire
 		(pts
-			(xy 272.415 122.555) (xy 272.415 132.715)
+			(xy 252.73 122.555) (xy 252.73 132.715)
 		)
 		(stroke
 			(width 0)
@@ -1722,7 +1722,7 @@
 	)
 	(wire
 		(pts
-			(xy 272.415 107.315) (xy 272.415 114.935)
+			(xy 252.73 107.315) (xy 252.73 114.935)
 		)
 		(stroke
 			(width 0)
@@ -1732,7 +1732,7 @@
 	)
 	(wire
 		(pts
-			(xy 272.415 95.885) (xy 272.415 99.695)
+			(xy 252.73 95.885) (xy 252.73 99.695)
 		)
 		(stroke
 			(width 0)
@@ -2126,7 +2126,7 @@
 	)
 	(global_label "pin24"
 		(shape bidirectional)
-		(at 272.415 95.885 90)
+		(at 252.73 95.885 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2136,7 +2136,7 @@
 		)
 		(uuid "2c747586-d9ab-4b85-987f-e98cc6be127c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 272.415 86.4667 90)
+			(at 252.73 86.4667 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2787,7 +2787,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 272.415 118.745 90)
+		(at 252.73 118.745 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
@@ -2796,7 +2796,7 @@
 		(fields_autoplaced yes)
 		(uuid "11fe3892-bc37-43b5-b33b-86c558606daf")
 		(property "Reference" "Onboard_D1"
-			(at 276.225 119.0624 90)
+			(at 256.54 119.0624 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2805,7 +2805,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 276.225 121.6024 90)
+			(at 256.54 121.6024 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2814,7 +2814,7 @@
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_1206_3216Metric_Pad1.42x1.75mm_HandSolder"
-			(at 272.415 118.745 0)
+			(at 252.73 118.745 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2823,7 +2823,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 272.415 118.745 0)
+			(at 252.73 118.745 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2832,7 +2832,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 272.415 118.745 0)
+			(at 252.73 118.745 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3061,7 +3061,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 272.415 132.715 0)
+		(at 252.73 132.715 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
@@ -3070,7 +3070,7 @@
 		(fields_autoplaced yes)
 		(uuid "775ac983-15e6-4eda-bdb9-9600d38c63e0")
 		(property "Reference" "#PWR050"
-			(at 272.415 139.065 0)
+			(at 252.73 139.065 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3079,7 +3079,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 272.415 137.795 0)
+			(at 252.73 137.795 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3087,7 +3087,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 272.415 132.715 0)
+			(at 252.73 132.715 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3096,7 +3096,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 272.415 132.715 0)
+			(at 252.73 132.715 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3105,7 +3105,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 272.415 132.715 0)
+			(at 252.73 132.715 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3719,7 +3719,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 272.415 103.505 0)
+		(at 252.73 103.505 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
@@ -3728,7 +3728,7 @@
 		(fields_autoplaced yes)
 		(uuid "e60e7297-05c1-4997-8648-dbc1ca1dfbc4")
 		(property "Reference" "Onboard_RD1"
-			(at 274.955 102.2349 0)
+			(at 255.27 102.2349 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3737,7 +3737,7 @@
 			)
 		)
 		(property "Value" "100"
-			(at 274.955 104.7749 0)
+			(at 255.27 104.7749 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3746,7 +3746,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 270.637 103.505 90)
+			(at 250.952 103.505 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3755,7 +3755,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 272.415 103.505 0)
+			(at 252.73 103.505 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3764,7 +3764,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 272.415 103.505 0)
+			(at 252.73 103.505 0)
 			(effects
 				(font
 					(size 1.27 1.27)

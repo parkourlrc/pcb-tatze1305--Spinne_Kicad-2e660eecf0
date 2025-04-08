@@ -1,4 +1,4 @@
-24780955383496648
+24786187755774681
 Audio_Module
 Reverb_BTDR-1H
 Digital Reverberation Unit, http://www.belton.co.kr/inc/downfile.php?seq=17&file=pdf (footprint from http://www.uk-electronic.de/PDF/BTDR-1.pdf)
@@ -99631,6 +99631,20 @@ Integrated Circuit
 4
 4
 bulme_footprints
+Spider_Background
+
+
+0
+0
+0
+bulme_footprints
+Spider_layer
+
+
+0
+0
+0
+bulme_footprints
 TPSMB1805CA
 DO-214AA (SMB J-Bend)
 TVS Diode (Bi-directional)
@@ -99693,3 +99707,10 @@ JST XH Connector Long Pads (Package){return}{return}Wire to board connector.  Pi
 0
 8
 8
+logos
+Spyder_Logo
+
+
+0
+0
+0
