@@ -343,10 +343,9 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "fb3a0ef2-ccfc-475a-8d11-eeebc6fd4af7")
 		(property "Reference" "Gyro_Sensor1"
-			(at 122.555 93.98 0)
+			(at 129.54 92.71 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -354,7 +353,7 @@
 			)
 		)
 		(property "Value" "Conn_01x04_Pin"
-			(at 122.555 96.52 0)
+			(at 129.54 95.25 0)
 			(effects
 				(font
 					(size 1.27 1.27)

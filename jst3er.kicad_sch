@@ -2,10 +2,10 @@
 	(version 20250114)
 	(generator "eeschema")
 	(generator_version "9.0")
-	(uuid "bf36ccf7-8b90-4cea-bbfa-506dba959f84")
+	(uuid "b658cf20-9329-41b4-bf6d-09444a8bb6ea")
 	(paper "A4")
 	(lib_symbols
-		(symbol "Connector:Conn_01x06_Pin"
+		(symbol "Connector:Conn_01x03_Pin"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -14,15 +14,15 @@
 			(in_bom yes)
 			(on_board yes)
 			(property "Reference" "J"
-				(at 0 7.62 0)
+				(at 0 5.08 0)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
 				)
 			)
-			(property "Value" "Conn_01x06_Pin"
-				(at 0 -10.16 0)
+			(property "Value" "Conn_01x03_Pin"
+				(at 0 -5.08 0)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -47,7 +47,7 @@
 					(hide yes)
 				)
 			)
-			(property "Description" "Generic connector, single row, 01x06, script generated"
+			(property "Description" "Generic connector, single row, 01x03, script generated"
 				(at 0 0 0)
 				(effects
 					(font
@@ -82,18 +82,7 @@
 					(hide yes)
 				)
 			)
-			(symbol "Conn_01x06_Pin_1_1"
-				(rectangle
-					(start 0.8636 5.207)
-					(end 0 4.953)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
+			(symbol "Conn_01x03_Pin_1_1"
 				(rectangle
 					(start 0.8636 2.667)
 					(end 0 2.413)
@@ -125,40 +114,6 @@
 					)
 					(fill
 						(type outline)
-					)
-				)
-				(rectangle
-					(start 0.8636 -4.953)
-					(end 0 -5.207)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start 0.8636 -7.493)
-					(end 0 -7.747)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 5.08) (xy 0.8636 5.08)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
 					)
 				)
 				(polyline
@@ -197,32 +152,8 @@
 						(type none)
 					)
 				)
-				(polyline
-					(pts
-						(xy 1.27 -5.08) (xy 0.8636 -5.08)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -7.62) (xy 0.8636 -7.62)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
 				(pin passive line
-					(at 5.08 5.08 180)
+					(at 5.08 2.54 180)
 					(length 3.81)
 					(name "Pin_1"
 						(effects
@@ -240,7 +171,7 @@
 					)
 				)
 				(pin passive line
-					(at 5.08 2.54 180)
+					(at 5.08 0 180)
 					(length 3.81)
 					(name "Pin_2"
 						(effects
@@ -258,7 +189,7 @@
 					)
 				)
 				(pin passive line
-					(at 5.08 0 180)
+					(at 5.08 -2.54 180)
 					(length 3.81)
 					(name "Pin_3"
 						(effects
@@ -268,60 +199,6 @@
 						)
 					)
 					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 -2.54 180)
-					(length 3.81)
-					(name "Pin_4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 -5.08 180)
-					(length 3.81)
-					(name "Pin_5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 -7.62 180)
-					(length 3.81)
-					(name "Pin_6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -436,214 +313,83 @@
 	)
 	(wire
 		(pts
-			(xy 127 87.63) (xy 131.445 87.63)
+			(xy 129.54 93.345) (xy 132.08 93.345)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "15e931da-0ed3-4efc-931d-40b506020e4b")
+		(uuid "27d9d04e-95e3-49d0-be55-eccdc0dcb311")
 	)
 	(wire
 		(pts
-			(xy 127 82.55) (xy 131.445 82.55)
+			(xy 129.54 98.425) (xy 132.08 98.425)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "2e2a30d8-0283-4af1-a832-c1b789c5dafb")
+		(uuid "a71134c6-9cd3-4a17-b732-39a7e614f5c4")
 	)
 	(wire
 		(pts
-			(xy 127 92.71) (xy 131.445 92.71)
+			(xy 129.54 95.885) (xy 132.08 95.885)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "74182fd2-c5bd-4e6a-b43d-380e0a09d920")
+		(uuid "e4e518ed-6391-47bc-abd6-f7d9532e3aac")
 	)
-	(wire
-		(pts
-			(xy 127 90.17) (xy 131.445 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8ccc9198-67bf-4bae-a9ef-aa6eb0d29858")
-	)
-	(wire
-		(pts
-			(xy 127 95.25) (xy 131.445 95.25)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a191132a-6687-4ff7-9504-a46c6722ec24")
-	)
-	(wire
-		(pts
-			(xy 127 85.09) (xy 131.445 85.09)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b1286e15-e435-4da2-b590-c7499af9228c")
-	)
-	(hierarchical_label "TRIGGER_1"
+	(hierarchical_label "VCCB"
 		(shape input)
-		(at 131.445 92.71 0)
+		(at 132.08 93.345 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "2c26d474-f1fe-4a94-9b07-575e91ac17b1")
+		(uuid "71177d5d-337b-45b6-8526-467d034a040f")
 	)
-	(hierarchical_label "VCC"
+	(hierarchical_label "PWM"
 		(shape input)
-		(at 131.445 90.17 0)
+		(at 132.08 95.885 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "3b159523-d4fb-4594-8dc3-8ec579d823a1")
-	)
-	(hierarchical_label "TRIGGER_2"
-		(shape input)
-		(at 131.445 82.55 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "427003f6-56b6-49db-bae0-b74d76d91a07")
-	)
-	(hierarchical_label "ECHO_1"
-		(shape input)
-		(at 131.445 95.25 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "84bdec98-0bfd-47c9-9089-652e85d3fb05")
-	)
-	(hierarchical_label "ECHO_2"
-		(shape input)
-		(at 131.445 85.09 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "97b5210c-9eeb-4062-b0b4-87d9d9be2628")
+		(uuid "7cd30148-e62b-462a-b0d2-fe3e729509b4")
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 131.445 87.63 90)
+		(lib_id "Connector:Conn_01x03_Pin")
+		(at 124.46 95.885 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "08868524-1c02-4e3d-9c10-780a67e95ef0")
-		(property "Reference" "#PWR063"
-			(at 137.795 87.63 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 134.62 87.6299 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 131.445 87.63 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 131.445 87.63 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 131.445 87.63 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "94487569-ab13-4f2f-a754-843fa3776f1f")
-		)
-		(instances
-			(project ""
-				(path "/63f5a8da-c9e8-4b26-9a17-2dbcdac59688/66c631cd-9fbc-4cf4-b507-021368d7dd25"
-					(reference "#PWR063")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Conn_01x06_Pin")
-		(at 121.92 87.63 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "68f20b5f-2a91-4a23-a455-93fe6565dd1a")
-		(property "Reference" "SubSonic_Sensor1"
-			(at 122.555 77.47 0)
+		(uuid "5b6ad3ec-f4e0-4b34-a68c-ba2350fb6592")
+		(property "Reference" "Axis_3"
+			(at 124.46 87.63 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "Conn_01x06_Pin"
-			(at 122.555 80.01 0)
+		(property "Value" "Conn_01x03_Pin"
+			(at 124.46 90.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" "jst:JST-XH-06-PACKAGE-LONG-PAD"
-			(at 121.92 87.63 0)
+		(property "Footprint" "jst:JST-XH-03-PACKAGE-LONG-PAD"
+			(at 124.46 95.885 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -652,7 +398,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 121.92 87.63 0)
+			(at 124.46 95.885 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -660,8 +406,8 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x06, script generated"
-			(at 121.92 87.63 0)
+		(property "Description" "Generic connector, single row, 01x03, script generated"
+			(at 124.46 95.885 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -670,27 +416,141 @@
 			)
 		)
 		(pin "2"
-			(uuid "97e558d0-2761-40af-a84c-56f91fe17e60")
-		)
-		(pin "1"
-			(uuid "62461c12-3a76-40ff-b4f4-de51a3c9cb93")
-		)
-		(pin "5"
-			(uuid "7f9adaee-a717-4b77-886c-6f22bbfb0eff")
-		)
-		(pin "6"
-			(uuid "3772f904-3709-49c9-bbec-8ed49d527dc8")
-		)
-		(pin "4"
-			(uuid "cf191784-6c2e-48b0-8cd8-95646d021fce")
+			(uuid "b082732e-ba56-4e81-97f5-135113edb713")
 		)
 		(pin "3"
-			(uuid "e7a4298e-3fd2-45e8-aac3-6ab149ef1de2")
+			(uuid "239892ff-a7a7-486c-b9ba-a18a9a17dafb")
+		)
+		(pin "1"
+			(uuid "4b3bab96-4fce-4da2-9721-cd301dd3f872")
 		)
 		(instances
-			(project ""
-				(path "/63f5a8da-c9e8-4b26-9a17-2dbcdac59688/66c631cd-9fbc-4cf4-b507-021368d7dd25"
-					(reference "SubSonic_Sensor1")
+			(project "Spinne_Werkstatt"
+				(path "/63f5a8da-c9e8-4b26-9a17-2dbcdac59688/d40f195f-0071-476f-918f-764861c02098/6eb9ec0f-ffd5-43aa-9caa-ec49b59d11a7/3af4b1c6-a714-4b65-b324-9730e7d5d4bc"
+					(reference "Axis_20")
+					(unit 1)
+				)
+				(path "/63f5a8da-c9e8-4b26-9a17-2dbcdac59688/d40f195f-0071-476f-918f-764861c02098/6eb9ec0f-ffd5-43aa-9caa-ec49b59d11a7/c5066641-938b-45fc-bd72-c8dac8675efb"
+					(reference "Axis_6")
+					(unit 1)
+				)
+				(path "/63f5a8da-c9e8-4b26-9a17-2dbcdac59688/d40f195f-0071-476f-918f-764861c02098/83c5a973-13ba-4318-b71a-cae1d9ce0ef2/3af4b1c6-a714-4b65-b324-9730e7d5d4bc"
+					(reference "Axis_18")
+					(unit 1)
+				)
+				(path "/63f5a8da-c9e8-4b26-9a17-2dbcdac59688/d40f195f-0071-476f-918f-764861c02098/83c5a973-13ba-4318-b71a-cae1d9ce0ef2/c5066641-938b-45fc-bd72-c8dac8675efb"
+					(reference "Axis_3")
+					(unit 1)
+				)
+				(path "/63f5a8da-c9e8-4b26-9a17-2dbcdac59688/d40f195f-0071-476f-918f-764861c02098/ac6ea8df-d6a1-4a13-b429-fead2a01d00c/3af4b1c6-a714-4b65-b324-9730e7d5d4bc"
+					(reference "Axis_21")
+					(unit 1)
+				)
+				(path "/63f5a8da-c9e8-4b26-9a17-2dbcdac59688/d40f195f-0071-476f-918f-764861c02098/ac6ea8df-d6a1-4a13-b429-fead2a01d00c/c5066641-938b-45fc-bd72-c8dac8675efb"
+					(reference "Axis_9")
+					(unit 1)
+				)
+				(path "/63f5a8da-c9e8-4b26-9a17-2dbcdac59688/d40f195f-0071-476f-918f-764861c02098/d60388d8-8111-442f-8e3f-f620717e54a3/3af4b1c6-a714-4b65-b324-9730e7d5d4bc"
+					(reference "Axis_19")
+					(unit 1)
+				)
+				(path "/63f5a8da-c9e8-4b26-9a17-2dbcdac59688/d40f195f-0071-476f-918f-764861c02098/d60388d8-8111-442f-8e3f-f620717e54a3/c5066641-938b-45fc-bd72-c8dac8675efb"
+					(reference "Axis_12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 132.08 98.425 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a90451b9-719e-4d02-8f91-ddd4505f6ebb")
+		(property "Reference" "#PWR018"
+			(at 138.43 98.425 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 135.89 98.4249 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 132.08 98.425 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 132.08 98.425 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 132.08 98.425 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "ba98a464-b36e-4cef-9f4a-fcd529c294d3")
+		)
+		(instances
+			(project "Spinne_Werkstatt"
+				(path "/63f5a8da-c9e8-4b26-9a17-2dbcdac59688/d40f195f-0071-476f-918f-764861c02098/6eb9ec0f-ffd5-43aa-9caa-ec49b59d11a7/3af4b1c6-a714-4b65-b324-9730e7d5d4bc"
+					(reference "#PWR077")
+					(unit 1)
+				)
+				(path "/63f5a8da-c9e8-4b26-9a17-2dbcdac59688/d40f195f-0071-476f-918f-764861c02098/6eb9ec0f-ffd5-43aa-9caa-ec49b59d11a7/c5066641-938b-45fc-bd72-c8dac8675efb"
+					(reference "#PWR024")
+					(unit 1)
+				)
+				(path "/63f5a8da-c9e8-4b26-9a17-2dbcdac59688/d40f195f-0071-476f-918f-764861c02098/83c5a973-13ba-4318-b71a-cae1d9ce0ef2/3af4b1c6-a714-4b65-b324-9730e7d5d4bc"
+					(reference "#PWR075")
+					(unit 1)
+				)
+				(path "/63f5a8da-c9e8-4b26-9a17-2dbcdac59688/d40f195f-0071-476f-918f-764861c02098/83c5a973-13ba-4318-b71a-cae1d9ce0ef2/c5066641-938b-45fc-bd72-c8dac8675efb"
+					(reference "#PWR018")
+					(unit 1)
+				)
+				(path "/63f5a8da-c9e8-4b26-9a17-2dbcdac59688/d40f195f-0071-476f-918f-764861c02098/ac6ea8df-d6a1-4a13-b429-fead2a01d00c/3af4b1c6-a714-4b65-b324-9730e7d5d4bc"
+					(reference "#PWR078")
+					(unit 1)
+				)
+				(path "/63f5a8da-c9e8-4b26-9a17-2dbcdac59688/d40f195f-0071-476f-918f-764861c02098/ac6ea8df-d6a1-4a13-b429-fead2a01d00c/c5066641-938b-45fc-bd72-c8dac8675efb"
+					(reference "#PWR056")
+					(unit 1)
+				)
+				(path "/63f5a8da-c9e8-4b26-9a17-2dbcdac59688/d40f195f-0071-476f-918f-764861c02098/d60388d8-8111-442f-8e3f-f620717e54a3/3af4b1c6-a714-4b65-b324-9730e7d5d4bc"
+					(reference "#PWR076")
+					(unit 1)
+				)
+				(path "/63f5a8da-c9e8-4b26-9a17-2dbcdac59688/d40f195f-0071-476f-918f-764861c02098/d60388d8-8111-442f-8e3f-f620717e54a3/c5066641-938b-45fc-bd72-c8dac8675efb"
+					(reference "#PWR062")
 					(unit 1)
 				)
 			)

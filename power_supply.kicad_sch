@@ -1242,7 +1242,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "073947e6-849c-41c9-8a49-477d703982e7")
-		(property "Reference" "#PWR039"
+		(property "Reference" "#PWR040"
 			(at 241.3 113.03 0)
 			(effects
 				(font
@@ -1292,7 +1292,7 @@
 		(instances
 			(project "Spinne_Werkstatt"
 				(path "/63f5a8da-c9e8-4b26-9a17-2dbcdac59688/9ea568c0-c905-4ceb-bb6c-d1afdbe07a3c"
-					(reference "#PWR039")
+					(reference "#PWR040")
 					(unit 1)
 				)
 			)
@@ -1378,7 +1378,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "14ae7d96-41b0-4213-a611-8d4542a4c2b1")
-		(property "Reference" "#PWR034"
+		(property "Reference" "#PWR035"
 			(at 128.27 113.03 0)
 			(effects
 				(font
@@ -1428,7 +1428,7 @@
 		(instances
 			(project "Spinne_Werkstatt"
 				(path "/63f5a8da-c9e8-4b26-9a17-2dbcdac59688/9ea568c0-c905-4ceb-bb6c-d1afdbe07a3c"
-					(reference "#PWR034")
+					(reference "#PWR035")
 					(unit 1)
 				)
 			)
@@ -1638,7 +1638,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "31c31eb1-9ec8-4b17-a0f0-8f7d789eaee0")
-		(property "Reference" "#PWR036"
+		(property "Reference" "#PWR037"
 			(at 162.56 113.03 0)
 			(effects
 				(font
@@ -1688,7 +1688,7 @@
 		(instances
 			(project "Spinne_Werkstatt"
 				(path "/63f5a8da-c9e8-4b26-9a17-2dbcdac59688/9ea568c0-c905-4ceb-bb6c-d1afdbe07a3c"
-					(reference "#PWR036")
+					(reference "#PWR037")
 					(unit 1)
 				)
 			)
@@ -1704,7 +1704,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "60004d78-37a6-4454-9b1e-0d4a1fde02be")
-		(property "Reference" "#PWR037"
+		(property "Reference" "#PWR038"
 			(at 209.55 113.03 0)
 			(effects
 				(font
@@ -1754,7 +1754,7 @@
 		(instances
 			(project "Spinne_Werkstatt"
 				(path "/63f5a8da-c9e8-4b26-9a17-2dbcdac59688/9ea568c0-c905-4ceb-bb6c-d1afdbe07a3c"
-					(reference "#PWR037")
+					(reference "#PWR038")
 					(unit 1)
 				)
 			)
@@ -1770,7 +1770,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6425c496-6a79-4ec0-9b1b-b451defa35cd")
-		(property "Reference" "#PWR038"
+		(property "Reference" "#PWR039"
 			(at 226.06 113.03 0)
 			(effects
 				(font
@@ -1820,7 +1820,7 @@
 		(instances
 			(project "Spinne_Werkstatt"
 				(path "/63f5a8da-c9e8-4b26-9a17-2dbcdac59688/9ea568c0-c905-4ceb-bb6c-d1afdbe07a3c"
-					(reference "#PWR038")
+					(reference "#PWR039")
 					(unit 1)
 				)
 			)
@@ -1836,7 +1836,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "72a4870d-83cb-48f9-8ad4-f874f58304ab")
-		(property "Reference" "#PWR032"
+		(property "Reference" "#PWR033"
 			(at 77.47 113.03 0)
 			(effects
 				(font
@@ -1886,7 +1886,7 @@
 		(instances
 			(project "Spinne_Werkstatt"
 				(path "/63f5a8da-c9e8-4b26-9a17-2dbcdac59688/9ea568c0-c905-4ceb-bb6c-d1afdbe07a3c"
-					(reference "#PWR032")
+					(reference "#PWR033")
 					(unit 1)
 				)
 			)
@@ -2446,7 +2446,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c6df3a85-9e2f-428a-b486-4df6e6403805")
-		(property "Reference" "#PWR033"
+		(property "Reference" "#PWR034"
 			(at 92.71 113.03 0)
 			(effects
 				(font
@@ -2496,7 +2496,7 @@
 		(instances
 			(project "Spinne_Werkstatt"
 				(path "/63f5a8da-c9e8-4b26-9a17-2dbcdac59688/9ea568c0-c905-4ceb-bb6c-d1afdbe07a3c"
-					(reference "#PWR033")
+					(reference "#PWR034")
 					(unit 1)
 				)
 			)
@@ -2512,7 +2512,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e20670c0-79dc-477c-8829-9817f50187dd")
-		(property "Reference" "#PWR035"
+		(property "Reference" "#PWR036"
 			(at 147.32 113.03 0)
 			(effects
 				(font
@@ -2562,7 +2562,7 @@
 		(instances
 			(project "Spinne_Werkstatt"
 				(path "/63f5a8da-c9e8-4b26-9a17-2dbcdac59688/9ea568c0-c905-4ceb-bb6c-d1afdbe07a3c"
-					(reference "#PWR035")
+					(reference "#PWR036")
 					(unit 1)
 				)
 			)
@@ -2578,7 +2578,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "eff78820-fc80-4c20-bbc3-d85601b50715")
-		(property "Reference" "#PWR031"
+		(property "Reference" "#PWR032"
 			(at 58.42 113.03 0)
 			(effects
 				(font
@@ -2628,7 +2628,7 @@
 		(instances
 			(project "Spinne_Werkstatt"
 				(path "/63f5a8da-c9e8-4b26-9a17-2dbcdac59688/9ea568c0-c905-4ceb-bb6c-d1afdbe07a3c"
-					(reference "#PWR031")
+					(reference "#PWR032")
 					(unit 1)
 				)
 			)

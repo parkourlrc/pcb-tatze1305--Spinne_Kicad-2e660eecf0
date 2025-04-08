@@ -1169,16 +1169,6 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "TODO\n"
-		(exclude_from_sim no)
-		(at 99.695 86.995 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "05e224bc-03d3-4348-945c-ae23c1584e0d")
-	)
 	(text "UART: PI --> ESP\n	PIN 10:RX --> IO 17\n	PIN 8:TX  --> IO 16\n\nRST: PI --> ESP\n	PIN 12 --> EN"
 		(exclude_from_sim no)
 		(at 133.0452 44.196 0)
@@ -1195,18 +1185,6 @@
 		(color 0 0 0 0)
 		(uuid "5d3e35bd-3ea4-40c9-9cde-6a5858a9ee2a")
 	)
-	(no_connect
-		(at 107.95 97.155)
-		(uuid "4bc9a8f5-b0e4-4559-ae93-21d416d33d52")
-	)
-	(no_connect
-		(at 107.95 86.995)
-		(uuid "73983549-b32d-473e-9a4b-650da9cb2f68")
-	)
-	(no_connect
-		(at 107.95 94.615)
-		(uuid "e5d29b1b-3d38-4e72-9ab9-b7cafc47ad04")
-	)
 	(wire
 		(pts
 			(xy 107.95 92.075) (xy 112.395 92.075)
@@ -1215,7 +1193,27 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "085986c5-bfb1-49a4-88d3-ea14d70cba96")
+		(uuid "11e97e9b-3484-4135-8560-4a018ce1697e")
+	)
+	(wire
+		(pts
+			(xy 107.95 86.995) (xy 112.395 86.995)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "39f044e0-bf26-4a9c-9626-cadff447136b")
+	)
+	(wire
+		(pts
+			(xy 107.95 94.615) (xy 112.395 94.615)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4f51a455-dff1-4caa-a334-ef15183642e5")
 	)
 	(wire
 		(pts
@@ -1226,6 +1224,26 @@
 			(type default)
 		)
 		(uuid "568fc102-429c-46c7-9086-2188f08f0fc7")
+	)
+	(wire
+		(pts
+			(xy 107.95 102.235) (xy 112.395 102.235)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "693cbcc6-f7df-4e60-8774-64f4d4b94adc")
+	)
+	(wire
+		(pts
+			(xy 107.95 97.155) (xy 112.395 97.155)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f479a48-89e6-482a-9c59-2340f6fe817a")
 	)
 	(wire
 		(pts
@@ -1246,6 +1264,16 @@
 			(type default)
 		)
 		(uuid "72d89ec6-382c-459f-9997-d209f4555eba")
+	)
+	(wire
+		(pts
+			(xy 107.95 104.775) (xy 112.395 104.775)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "75baa492-7aba-468a-9140-92cc143af324")
 	)
 	(wire
 		(pts
@@ -1279,6 +1307,16 @@
 	)
 	(wire
 		(pts
+			(xy 107.95 120.015) (xy 112.395 120.015)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9cac9430-96b3-4589-abc7-19892c83c0be")
+	)
+	(wire
+		(pts
 			(xy 165.735 122.555) (xy 165.735 125.095)
 		)
 		(stroke
@@ -1287,19 +1325,20 @@
 		)
 		(uuid "ac4b0006-ff32-4f0b-8558-4af32dcf27f3")
 	)
-	(wire
-		(pts
-			(xy 107.95 89.535) (xy 112.395 89.535)
+	(hierarchical_label "SERVO1"
+		(shape input)
+		(at 107.95 104.775 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
 		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d42edb7e-82ac-43f2-aba6-21dcb38ae846")
+		(uuid "08086a48-05c9-4f9d-8578-247bd8a19eaf")
 	)
 	(hierarchical_label "ECHO_1"
 		(shape input)
-		(at 107.95 89.535 180)
+		(at 107.95 102.235 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1308,9 +1347,20 @@
 		)
 		(uuid "1bf9af40-acbc-402c-967f-a2092ece2f96")
 	)
+	(hierarchical_label "SERVO2"
+		(shape input)
+		(at 107.95 120.015 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "67bbb244-d31b-4c16-b6d6-4513b3b55d29")
+	)
 	(hierarchical_label "TRIGGER_2"
 		(shape input)
-		(at 107.95 97.155 180)
+		(at 107.95 92.075 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1354,7 +1404,7 @@
 	)
 	(hierarchical_label "TRIGGER_1"
 		(shape input)
-		(at 107.95 92.075 180)
+		(at 107.95 97.155 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1732,7 +1782,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8393b3ba-0036-4c90-bafa-28bae050dc64")
-		(property "Reference" "#PWR050"
+		(property "Reference" "#PWR051"
 			(at 165.735 133.985 0)
 			(effects
 				(font
@@ -1782,7 +1832,7 @@
 		(instances
 			(project ""
 				(path "/63f5a8da-c9e8-4b26-9a17-2dbcdac59688/b581cbc1-79d8-450b-8d05-e6f68d181d8f"
-					(reference "#PWR050")
+					(reference "#PWR051")
 					(unit 1)
 				)
 			)
