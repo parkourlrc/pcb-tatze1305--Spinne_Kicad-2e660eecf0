@@ -931,12 +931,6 @@
 		(color 0 0 0 0)
 		(uuid "7555f827-96bf-49b8-8450-e467a0496a8f")
 	)
-	(junction
-		(at 262.255 32.385)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "bfb6be8e-7a8a-4261-a32e-af8249795990")
-	)
 	(wire
 		(pts
 			(xy 257.175 80.01) (xy 264.16 80.01)
@@ -1519,16 +1513,6 @@
 	)
 	(wire
 		(pts
-			(xy 265.43 34.925) (xy 262.255 34.925)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b2f29220-4128-46d7-b4cb-4c32a14f0f1c")
-	)
-	(wire
-		(pts
 			(xy 370.84 60.325) (xy 367.03 60.325)
 		)
 		(stroke
@@ -1726,16 +1710,6 @@
 			(type default)
 		)
 		(uuid "df399ec4-a687-4acc-a6dd-03f048023d33")
-	)
-	(wire
-		(pts
-			(xy 262.255 34.925) (xy 262.255 32.385)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "df433c8e-0475-47b2-b238-951b43dae48b")
 	)
 	(wire
 		(pts
@@ -5108,16 +5082,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-			)
-		)
-		(pin "Status_LED" input
-			(at 265.43 34.925 180)
-			(uuid "a371dc0d-06df-4504-a021-eda25dfa1d48")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 		(pin "SCL" input

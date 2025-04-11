@@ -1276,7 +1276,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SOIC127P600X175-14N"
+		(property "Footprint" "bulme_footprints:SOIC127P600X175-14N"
 			(at 136.525 180.645 0)
 			(effects
 				(font
