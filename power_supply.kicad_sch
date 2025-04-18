@@ -1663,7 +1663,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "073947e6-849c-41c9-8a49-477d703982e7")
-		(property "Reference" "#PWR040"
+		(property "Reference" "#PWR038"
 			(at 160.655 142.875 0)
 			(effects
 				(font
@@ -1713,7 +1713,7 @@
 		(instances
 			(project "Spinne_Werkstatt"
 				(path "/63f5a8da-c9e8-4b26-9a17-2dbcdac59688/9ea568c0-c905-4ceb-bb6c-d1afdbe07a3c"
-					(reference "#PWR040")
+					(reference "#PWR038")
 					(unit 1)
 				)
 			)
@@ -1799,7 +1799,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "14ae7d96-41b0-4213-a611-8d4542a4c2b1")
-		(property "Reference" "#PWR035"
+		(property "Reference" "#PWR039"
 			(at 172.72 86.36 0)
 			(effects
 				(font
@@ -1849,7 +1849,7 @@
 		(instances
 			(project "Spinne_Werkstatt"
 				(path "/63f5a8da-c9e8-4b26-9a17-2dbcdac59688/9ea568c0-c905-4ceb-bb6c-d1afdbe07a3c"
-					(reference "#PWR035")
+					(reference "#PWR039")
 					(unit 1)
 				)
 			)
@@ -2059,7 +2059,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "30eaaf6c-cf04-4e0c-85c1-cb2f0c5ff17d")
-		(property "Reference" "R_D_5V_Servo"
+		(property "Reference" "R_D_5V_Servo1"
 			(at 133.35 66.0399 0)
 			(effects
 				(font
@@ -2113,7 +2113,7 @@
 		(instances
 			(project "Spinne_Werkstatt"
 				(path "/63f5a8da-c9e8-4b26-9a17-2dbcdac59688/9ea568c0-c905-4ceb-bb6c-d1afdbe07a3c"
-					(reference "R_D_5V_Servo")
+					(reference "R_D_5V_Servo1")
 					(unit 1)
 				)
 			)
@@ -2129,7 +2129,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "31c31eb1-9ec8-4b17-a0f0-8f7d789eaee0")
-		(property "Reference" "#PWR037"
+		(property "Reference" "#PWR042"
 			(at 207.01 86.36 0)
 			(effects
 				(font
@@ -2179,7 +2179,7 @@
 		(instances
 			(project "Spinne_Werkstatt"
 				(path "/63f5a8da-c9e8-4b26-9a17-2dbcdac59688/9ea568c0-c905-4ceb-bb6c-d1afdbe07a3c"
-					(reference "#PWR037")
+					(reference "#PWR042")
 					(unit 1)
 				)
 			)
@@ -2195,7 +2195,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3a771cbf-d9ee-4bea-abe7-04f925995bf2")
-		(property "Reference" "#PWR073"
+		(property "Reference" "#PWR036"
 			(at 130.81 86.36 0)
 			(effects
 				(font
@@ -2245,7 +2245,7 @@
 		(instances
 			(project "Spinne_Werkstatt"
 				(path "/63f5a8da-c9e8-4b26-9a17-2dbcdac59688/9ea568c0-c905-4ceb-bb6c-d1afdbe07a3c"
-					(reference "#PWR073")
+					(reference "#PWR036")
 					(unit 1)
 				)
 			)
@@ -2260,7 +2260,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "3f3d6f31-09a0-4cf7-a429-ab4e57b6acae")
-		(property "Reference" "D_3.3V_ESP"
+		(property "Reference" "D_3.3V_ESP1"
 			(at 179.07 131.445 90)
 			(effects
 				(font
@@ -2314,7 +2314,7 @@
 		(instances
 			(project "Spinne_Werkstatt"
 				(path "/63f5a8da-c9e8-4b26-9a17-2dbcdac59688/9ea568c0-c905-4ceb-bb6c-d1afdbe07a3c"
-					(reference "D_3.3V_ESP")
+					(reference "D_3.3V_ESP1")
 					(unit 1)
 				)
 			)
@@ -2330,7 +2330,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "60004d78-37a6-4454-9b1e-0d4a1fde02be")
-		(property "Reference" "#PWR038"
+		(property "Reference" "#PWR035"
 			(at 128.905 142.875 0)
 			(effects
 				(font
@@ -2380,7 +2380,7 @@
 		(instances
 			(project "Spinne_Werkstatt"
 				(path "/63f5a8da-c9e8-4b26-9a17-2dbcdac59688/9ea568c0-c905-4ceb-bb6c-d1afdbe07a3c"
-					(reference "#PWR038")
+					(reference "#PWR035")
 					(unit 1)
 				)
 			)
@@ -2396,7 +2396,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6425c496-6a79-4ec0-9b1b-b451defa35cd")
-		(property "Reference" "#PWR039"
+		(property "Reference" "#PWR037"
 			(at 145.415 142.875 0)
 			(effects
 				(font
@@ -2446,7 +2446,7 @@
 		(instances
 			(project "Spinne_Werkstatt"
 				(path "/63f5a8da-c9e8-4b26-9a17-2dbcdac59688/9ea568c0-c905-4ceb-bb6c-d1afdbe07a3c"
-					(reference "#PWR039")
+					(reference "#PWR037")
 					(unit 1)
 				)
 			)
@@ -2462,7 +2462,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6a197073-f6b0-4b74-8ff0-67481f91377d")
-		(property "Reference" "#PWR075"
+		(property "Reference" "#PWR040"
 			(at 175.895 142.875 0)
 			(effects
 				(font
@@ -2512,7 +2512,7 @@
 		(instances
 			(project "Spinne_Werkstatt"
 				(path "/63f5a8da-c9e8-4b26-9a17-2dbcdac59688/9ea568c0-c905-4ceb-bb6c-d1afdbe07a3c"
-					(reference "#PWR075")
+					(reference "#PWR040")
 					(unit 1)
 				)
 			)
@@ -2594,7 +2594,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7971ab5b-c80e-450d-a6e6-2ecfa5b5c07e")
-		(property "Reference" "R_D_3.3V_ESP"
+		(property "Reference" "R_D_3.3V_ESP1"
 			(at 178.435 122.5549 0)
 			(effects
 				(font
@@ -2648,7 +2648,7 @@
 		(instances
 			(project "Spinne_Werkstatt"
 				(path "/63f5a8da-c9e8-4b26-9a17-2dbcdac59688/9ea568c0-c905-4ceb-bb6c-d1afdbe07a3c"
-					(reference "R_D_3.3V_ESP")
+					(reference "R_D_3.3V_ESP1")
 					(unit 1)
 				)
 			)
@@ -2733,7 +2733,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "85f5a0b6-2b51-4783-92df-de93ba33cc47")
-		(property "Reference" "D_5V_Servo"
+		(property "Reference" "D_5V_Servo1"
 			(at 133.985 74.93 90)
 			(effects
 				(font
@@ -2787,7 +2787,7 @@
 		(instances
 			(project "Spinne_Werkstatt"
 				(path "/63f5a8da-c9e8-4b26-9a17-2dbcdac59688/9ea568c0-c905-4ceb-bb6c-d1afdbe07a3c"
-					(reference "D_5V_Servo")
+					(reference "D_5V_Servo1")
 					(unit 1)
 				)
 			)
@@ -2802,7 +2802,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "881e4052-f979-4d14-aef6-8df7169c7af6")
-		(property "Reference" "D_5V_Raspi"
+		(property "Reference" "D_5V_Raspi1"
 			(at 226.695 74.93 90)
 			(effects
 				(font
@@ -2856,7 +2856,7 @@
 		(instances
 			(project "Spinne_Werkstatt"
 				(path "/63f5a8da-c9e8-4b26-9a17-2dbcdac59688/9ea568c0-c905-4ceb-bb6c-d1afdbe07a3c"
-					(reference "D_5V_Raspi")
+					(reference "D_5V_Raspi1")
 					(unit 1)
 				)
 			)
@@ -3153,7 +3153,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9c13900c-33bb-404d-9918-deec2d8956c9")
-		(property "Reference" "#PWR074"
+		(property "Reference" "#PWR043"
 			(at 223.52 86.36 0)
 			(effects
 				(font
@@ -3203,7 +3203,7 @@
 		(instances
 			(project "Spinne_Werkstatt"
 				(path "/63f5a8da-c9e8-4b26-9a17-2dbcdac59688/9ea568c0-c905-4ceb-bb6c-d1afdbe07a3c"
-					(reference "#PWR074")
+					(reference "#PWR043")
 					(unit 1)
 				)
 			)
@@ -3478,7 +3478,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e20670c0-79dc-477c-8829-9817f50187dd")
-		(property "Reference" "#PWR036"
+		(property "Reference" "#PWR041"
 			(at 191.77 86.36 0)
 			(effects
 				(font
@@ -3528,7 +3528,7 @@
 		(instances
 			(project "Spinne_Werkstatt"
 				(path "/63f5a8da-c9e8-4b26-9a17-2dbcdac59688/9ea568c0-c905-4ceb-bb6c-d1afdbe07a3c"
-					(reference "#PWR036")
+					(reference "#PWR041")
 					(unit 1)
 				)
 			)
@@ -3610,7 +3610,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f9599389-52c0-47b1-819c-a7bea60c1eb6")
-		(property "Reference" "R_D_5V_Raspi"
+		(property "Reference" "R_D_5V_Raspi1"
 			(at 226.06 66.0399 0)
 			(effects
 				(font
@@ -3664,7 +3664,7 @@
 		(instances
 			(project "Spinne_Werkstatt"
 				(path "/63f5a8da-c9e8-4b26-9a17-2dbcdac59688/9ea568c0-c905-4ceb-bb6c-d1afdbe07a3c"
-					(reference "R_D_5V_Raspi")
+					(reference "R_D_5V_Raspi1")
 					(unit 1)
 				)
 			)

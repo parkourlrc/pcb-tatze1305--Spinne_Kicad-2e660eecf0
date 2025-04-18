@@ -1782,7 +1782,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8393b3ba-0036-4c90-bafa-28bae050dc64")
-		(property "Reference" "#PWR051"
+		(property "Reference" "#PWR053"
 			(at 165.735 133.985 0)
 			(effects
 				(font
@@ -1832,7 +1832,7 @@
 		(instances
 			(project ""
 				(path "/63f5a8da-c9e8-4b26-9a17-2dbcdac59688/b581cbc1-79d8-450b-8d05-e6f68d181d8f"
-					(reference "#PWR051")
+					(reference "#PWR053")
 					(unit 1)
 				)
 			)

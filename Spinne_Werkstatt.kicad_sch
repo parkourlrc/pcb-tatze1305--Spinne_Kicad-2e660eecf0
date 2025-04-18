@@ -2131,7 +2131,7 @@
 	)
 	(global_label "pin13"
 		(shape input)
-		(at 299.085 118.745 0)
+		(at 299.085 113.665 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2141,7 +2141,7 @@
 		)
 		(uuid "56890f61-5570-4d99-b6e1-5bbb5557c400")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 307.392 118.745 0)
+			(at 307.392 113.665 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2923,7 +2923,7 @@
 	)
 	(global_label "pin11"
 		(shape input)
-		(at 299.085 113.665 0)
+		(at 299.085 118.745 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2933,7 +2933,7 @@
 		)
 		(uuid "fef3b0f6-9884-4648-90b4-4ec3459e7f8b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 307.392 113.665 0)
+			(at 307.392 118.745 0)
 			(effects
 				(font
 					(size 1.27 1.27)
