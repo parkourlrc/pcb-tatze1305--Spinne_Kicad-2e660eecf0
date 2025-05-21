@@ -1,0 +1,27 @@
+# KiCad Backup-Dateien
+*.bak
+*.tmp
+*.swp
+*~
+
+# Temporäre und Cache-Dateien
+fp-info-cache
+fp-lib-table
+__pycache__/
+*.pyc
+*.swo
+
+# Projektbezogene temporäre Dateien
+*.kicad_prl
+*.csv
+
+# Output-Dateien (Gerber, ZIP, PDF, etc.)
+#*.zip
+#*.dxf
+#*.pdf
+#/gerber/
+#/PDF/
+
+# Benutzerdefinierte oder Editor-spezifische Dateien
+.gitingore.swp
+
